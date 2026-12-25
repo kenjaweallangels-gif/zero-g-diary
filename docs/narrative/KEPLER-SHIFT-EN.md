@@ -1,6 +1,8 @@
 # Story Campaign Concept: *Kepler Shift* («Сдвиг Кеплера»)
 
-**[Русская версия (KEPLER-SHIFT-RU.md)](KEPLER-SHIFT-RU.md)** · **[README](../../README.md)** · **[ROADMAP](../../ROADMAP.md)**
+**[Русская версия (KEPLER-SHIFT-RU.md)](KEPLER-SHIFT-RU.md)** · **[Symbiosis Plan (SYMBIOSIS-PLAN-EN.md)](../SYMBIOSIS-PLAN-EN.md)** · **[README](../../README.md)** · **[ROADMAP](../../ROADMAP.md)**
+
+> **Symbiosis & Scenario Flexibility:** this document serves as the baseline dramatic spine of ***Kepler Shift*** inside the unified project **`Zero G Diary · Orbital Station Aurora (Kepler Shift)`**. The script intentionally adapts to player agency (Prologue staged inside Aurora's existing *Meridian*, *Istok*, and `H1`; AI companion **Miko** as an engineering clue; multiple investigative styles; and a 4th *Clean Telemetry* ending). See the full [Symbiosis Master Plan](../SYMBIOSIS-PLAN-EN.md).
 
 > *The campaign opens as a warm, tactile slice-of-life simulator on a 2030s low Earth orbit station — complete with crew banter, routine chores, and floating coffee — then turns the exact same instruments (radio deck, 6-DoF thrusters, physical grab) into tools of survival and forensic investigation.*
 

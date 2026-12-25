@@ -1,8 +1,8 @@
-# Zero G Diary (Aurora) — Roadmap / План развития
+# Zero G Diary · Orbital Station Aurora (Kepler Shift) — Roadmap / План развития
 
-**[English README](README.md)** · **[Русский README](README-RU.md)**
+**[English README](README.md)** · **[Русский README](README-RU.md)** · **[Symbiosis Plan (EN)](docs/SYMBIOSIS-PLAN-EN.md)** · **[План симбиоза (RU)](docs/SYMBIOSIS-PLAN-RU.md)**
 
-Zero G Diary is built in grounded, test-verified increments. Rather than abstract "space game" shortcuts, every milestone extends physical realism, human vulnerability, and real orbital beauty.
+Zero G Diary · Orbital Station Aurora (*Kepler Shift*) is built in grounded, test-verified increments fusing real orbital physics with a player-adaptive sci-fi mystery. All three working names remain paired while the unified symbiosis develops.
 
 ---
 
@@ -32,10 +32,10 @@ Zero G Diary is built in grounded, test-verified increments. Rather than abstrac
 - **Systemic Crisis Mechanics**: Micrometeoroid hull punctures & depressurization races (building on the VECTOR training breach core), power bus shorts & manual breaker rerouting, CO₂ scrubber saturation, thermal radiator damage (building on R4 EVA servicing), and debris conjunction emergencies.
 - **Stranded EVA & Rescue**: Depleted SAFER maneuvers, tether snagging, buddy rescue outside the hull.
 - **Expanded Station & Second Winged Craft**: Double habitable volume + second manned spacecraft with aft entry & mini-airlock.
-- **Human & AI Crew (Miko)**: Reactive NPC crewmates and AI companion Miko who monitor diagnostics and assist with repairs.
+- **Human & AI Crew (Miko)**: Reactive NPC crewmates and AI companion Miko who monitor diagnostics, assist with repairs, and hold a local telemetry cache that bridges into the *Kepler Shift* mystery.
 
 ## Phase 5 · Narrative Story Mode & Planetary Expeditions (`0.8.0`–`1.0.0`)
-- **Story Campaign — *Kepler Shift* («Сдвиг Кеплера»):** Hard-sci-fi detective thriller spanning **Prologue** (LEO *Zarya-2*, *Sokol* tug, *Delta-4* docking breach, Channel 14 `104.5 MHz`), **Act I** (GEO *Horizon* / Helios, physical vs digital clue contradictions), **Act II** (*Atlant* courier run Moon → Mars, lunar clinic stealth & social mystery), and **Act III** (*Ark* at Europa, informational "memory mirror", **3 endings**), with UE5 World Partition Data Layers (`DL_CleanStation` / `DL_AnomalyRuin`). Specs & data: **[EN](docs/narrative/KEPLER-SHIFT-EN.md)** · **[RU](docs/narrative/KEPLER-SHIFT-RU.md)**.
+- **Adaptive Story Campaign — *Kepler Shift* («Сдвиг Кеплера»):** Flexible hard-sci-fi detective thriller integrated directly into Aurora's real modules, `H1` spacecraft, `VECTOR` systems, and AI companion **Miko** — **Prologue** (*Meridian* / *Istok* / *H1* / *Delta-4* breach, Channel 14 `104.5 MHz`), **Act I** (GEO *Horizon* rotating ring / Helios, physical vs digital + Miko checksum clues), **Act II** (*Atlant* Moon → Mars, lunar clinic stealth & social mystery), and **Act III** (*Ark* at Europa, `World Partition Data Layers`, **4 adaptive endings** including *Clean Telemetry*). Master plan: **[EN](docs/SYMBIOSIS-PLAN-EN.md)** · **[RU](docs/SYMBIOSIS-PLAN-RU.md)** · Base script: **[EN](docs/narrative/KEPLER-SHIFT-EN.md)** · **[RU](docs/narrative/KEPLER-SHIFT-RU.md)**.
 - **Lunar, Mars & Venus Expeditions**: Powered descent, surface EVA on lunar regolith, and high-energy atmospheric reentry.
 - **Cooperative Multiplayer (1–5 Players)**: Multi-role crew (*Commander, Flight Engineer, EVA Specialist, Observatory/Navigation Officer, Medical/Life-Support*), shared persistent state, drop-in NPC replacement.
 - **100+ Deep-Space Destinations & Relativistic Proper Time**: Long-duration interplanetary & relativistic transit catalogs with light-delay communications.

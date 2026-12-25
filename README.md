@@ -1,9 +1,11 @@
-# Zero G Diary (Orbital Station Aurora)
+# Zero G Diary · Orbital Station Aurora (Kepler Shift)
 
 [![CI](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml/badge.svg)](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
 
-**[Русская версия (README-RU.md)](README-RU.md)** · **[Story Concept (*Kepler Shift*)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Roadmap (EN/RU)](ROADMAP.md)** · **[Releases](https://github.com/kenjaweallangels-gif/zero-g-diary/releases)** · **[Contributing](CONTRIBUTING.md)**
+**[Русская версия (README-RU.md)](README-RU.md)** · **[Symbiosis Plan (EN/RU)](docs/SYMBIOSIS-PLAN-EN.md)** · **[Scenario (*Kepler Shift*)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Roadmap (EN/RU)](ROADMAP.md)** · **[Releases](https://github.com/kenjaweallangels-gif/zero-g-diary/releases)** · **[Contributing](CONTRIBUTING.md)**
+
+> *Working title keeps all three names together — **Zero G Diary · Orbital Station Aurora (Kepler Shift)** — while the simulator and adaptive narrative evolve into one unified project.*
 
 > *Step outside a one-millimeter pressure hull into real orbital silence — experience both the breathtaking Overview Effect of a fragile blue Earth and the honest, primal fear of the abyss.*
 
@@ -28,15 +30,14 @@ Most space games turn orbit into weightless fantasy: instant thruster turns, mag
 - **The Greatness & Fragility of Orbit:** Inside the *Istok* observatory laboratory, dimming the room lights lets your eyes adapt until the ESO Milky Way dust lanes, green ~90 km airglow limb, and cataloged stars emerge above Earth.
 - **Verifiable Real Physics:** 24 H1 RCS nozzles integrated via RK4, dual-chamber airlock thermodynamics, cabin gas and power buses, rotating-ring Coriolis motion, NASA/JPL Horizons ephemeris interpolation, and reproducible cross-language tests.
 
-## Story Campaign Concept: *Kepler Shift* («Сдвиг Кеплера»)
+## Unified Symbiosis: Sandbox Simulator + Adaptive Story (*Kepler Shift*)
 
-Zero G Diary's planned narrative campaign turns the simulator's real orbital instruments (handheld radio deck, 6-DoF movement, physical grab, depressurization gauges) into tools of survival and forensic investigation across **a Prologue + 3 Acts**:
+**Zero G Diary · Orbital Station Aurora (Kepler Shift)** fuses hard-science orbital simulation with a player-adaptive mystery campaign rather than keeping them on separate rails:
 
-- **Prologue (LEO · *Zarya-2*, *Sokol* tug, *Delta-4*):** warm orbital routine, rapport with Lena, a **Memory Anchor** choice, early Channel 14 (`104.5 MHz`) interference, and a docking breach.
-- **Act I (GEO · *Horizon* / Helios):** survivors are rescued while colleagues vanish from official records as "killed in the accident" — forcing you to weigh physical evidence (Igor's broken watch) against digital logs (death certificate, cafeteria log #402).
-- **Act II (*Atlant* · Moon → Mars) & Act III (*Ark* · Europa):** interplanetary courier runs, stealth/social mystery, seamless reality shifts (`World Partition Data Layers`), and **3 endings** (*Protocol of Silence*, *Evacuation*, *The Shift*).
+- **Two equal modes on one core:** **Free Flight / Observatory / Planetarium** stays unlocked without forced cutscenes; the **Adaptive Story Campaign (*Kepler Shift*)** runs on the exact same physics, spacecraft (`H1`), cabin systems (`VECTOR`), AI companion (**Miko**), and real station rooms (`Meridian`, `Istok`).
+- **Scenario adapts to the player:** manual 6-DoF piloting or optional flight assists; organic discovery of Channel 14 (`104.5 MHz`) on the radio deck; real depressurization survival during the *Delta-4* breach; engineering, stealth, or direct investigation styles across **Prologue + 3 Acts** (*Aurora* / *Delta-4* → *Horizon* ring → *Atlant* Moon/Mars → *Ark* at Europa) leading to **4 adaptive endings**.
 
-Read the full spec and data assets: **[English (KEPLER-SHIFT-EN.md)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Русский (KEPLER-SHIFT-RU.md)](docs/narrative/KEPLER-SHIFT-RU.md)** · **[`prologue_scenes.json`](docs/narrative/prologue_scenes.json)** · **[`clues_database.json`](docs/narrative/clues_database.json)**.
+Read the unified plan & story assets: **[Symbiosis Plan (EN)](docs/SYMBIOSIS-PLAN-EN.md)** · **[План симбиоза (RU)](docs/SYMBIOSIS-PLAN-RU.md)** · **[Base Scenario (EN)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Сценарий (RU)](docs/narrative/KEPLER-SHIFT-RU.md)** · **[`prologue_scenes.json`](docs/narrative/prologue_scenes.json)** · **[`clues_database.json`](docs/narrative/clues_database.json)**.
 
 ---
 
@@ -95,6 +96,7 @@ zero-g-diary/
 │   ├── workflows/ci.yml           # Cross-platform CI (g++, clang++, Windows MSVC, Node 20)
 │   └── ISSUE_TEMPLATE/            # Bug report & feature request templates
 ├── docs/
+│   ├── SYMBIOSIS-PLAN-EN.md / SYMBIOSIS-PLAN-RU.md # Unified sandbox + adaptive story plan
 │   ├── media/                     # 1080p screenshots from UE5 alpha
 │   └── narrative/                 # Kepler Shift concept (EN/RU), scenes, clues, characters, art prompts
 ├── src/ + public/ + desktop/      # Gen 1: Three.js / WebGL 2 / Vite 8 / Electron 44

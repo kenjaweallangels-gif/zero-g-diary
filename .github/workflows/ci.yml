@@ -38,7 +38,7 @@ jobs:
         run: cmake -S ue5 -B build
       - name: Build
         run: cmake --build build --config Release --parallel 2
-      - name: Test (9 CTest suites)
+      - name: Test (10 CTest suites)
         run: ctest --test-dir build -C Release --output-on-failure --no-tests=error
       - name: Run drift-demo CSV experiment (POSIX)
         if: runner.os != 'Windows'
