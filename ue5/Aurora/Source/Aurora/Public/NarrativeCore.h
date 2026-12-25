@@ -103,6 +103,10 @@ public:
         return discovered_.size();
     }
 
+    void resetDiscovered() {
+        discovered_.clear();
+    }
+
     std::vector<ClueContradiction> activeContradictions() const {
         std::vector<ClueContradiction> result;
         std::unordered_set<std::string> seenPairs;
@@ -162,6 +166,15 @@ public:
         }
         lines_[line.id] = std::move(line);
         return true;
+    }
+
+    void clearLines() {
+        lines_.clear();
+        currentLineId_.clear();
+    }
+
+    void clearFlags() {
+        flags_.clear();
     }
 
     bool start(const std::string& startLineId) {
@@ -236,6 +249,72 @@ private:
     std::unordered_map<std::string, DialogueLine> lines_;
     std::unordered_set<std::string> flags_;
     std::string currentLineId_;
+};
+
+// Symbiosis Player-Adaptation Layer (Zero G Diary · Aurora + Kepler Shift)
+enum class CampaignMode {
+    FreeFlight,
+    SymbiosisPrologue
+};
+
+enum class GuidanceLevel {
+    HardcoreManual,
+    StandardAssisted
+};
+
+enum class InvestigationStyle {
+    Undecided,
+    Engineering,
+    Stealth,
+    Direct
+};
+
+enum class BreachOutcome {
+    NotTriggered,
+    Contained,
+    PartialLoss,
+    EmergencyEvac
+};
+
+struct SymbiosisState {
+    CampaignMode mode = CampaignMode::FreeFlight;
+    GuidanceLevel guidance = GuidanceLevel::StandardAssisted;
+    InvestigationStyle style = InvestigationStyle::Undecided;
+    BreachOutcome delta4Breach = BreachOutcome::NotTriggered;
+    bool mikoCacheIntact = true;
+    bool mikoChecksumMismatchFound = false;
+    double channel14PeakClarity = 0.0;
+
+    void recordChannel14Clarity(double clarity) {
+        if (!std::isfinite(clarity)) {
+            return;
+        }
+        const double clamped = std::clamp(clarity, 0.0, 1.0);
+        if (clamped > channel14PeakClarity) {
+            channel14PeakClarity = clamped;
+        }
+    }
+
+    BreachOutcome evaluateDelta4Breach(double minCabinPressureKPa, bool hatchSealed, bool suitDonned) {
+        if (!std::isfinite(minCabinPressureKPa)) {
+            return delta4Breach;
+        }
+        if (minCabinPressureKPa >= 75.0 && hatchSealed) {
+            delta4Breach = BreachOutcome::Contained;
+        } else if (minCabinPressureKPa >= 30.0 || suitDonned) {
+            delta4Breach = BreachOutcome::PartialLoss;
+        } else {
+            delta4Breach = BreachOutcome::EmergencyEvac;
+        }
+        return delta4Breach;
+    }
+
+    bool canUnlockCleanTelemetryEnding(const ClueBoard& board) const {
+        return mikoCacheIntact &&
+               mikoChecksumMismatchFound &&
+               delta4Breach != BreachOutcome::EmergencyEvac &&
+               board.activeContradictions().size() >= 2;
+    }
 };
 
 } // namespace AuroraSim

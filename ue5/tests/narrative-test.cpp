@@ -63,7 +63,7 @@ void testRadioSpectrum() {
     expectNear(deck.signalClarity("bad_sigma"), 0.0, 1e-12, "zero sigma returns 0");
 }
 
-void testClueBoard() {
+void testClueBoardAndSymbiosis() {
     AuroraSim::ClueBoard board;
     expect(board.registerClue({"clue_igor_watch", "Physical", "clue_igor_death_cert"}),
            "register clue_igor_watch");
@@ -73,6 +73,8 @@ void testClueBoard() {
            "register clue_cafeteria_log");
     expect(board.registerClue({"clue_channel_14", "Audio", ""}),
            "register clue_channel_14");
+    expect(board.registerClue({"clue_miko_cache_checksum", "Digital", "clue_igor_death_cert"}),
+           "register clue_miko_cache_checksum");
 
     expect(!board.discover("unknown_clue"), "unknown clue ignored");
     expect(board.discover("clue_igor_watch"), "discover watch first time");
@@ -100,6 +102,51 @@ void testClueBoard() {
     expect(board.discover("clue_channel_14"), "discover channel 14");
     expect(board.discoveredCount() == 4, "discovered count 4");
     expect(board.activeContradictions().size() == 2, "no false positive contradiction");
+
+    expect(board.discover("clue_miko_cache_checksum"), "discover miko cache checksum");
+    auto c3 = board.activeContradictions();
+    expect(board.discoveredCount() == 5, "discovered count 5");
+    expect(c3.size() == 3, "miko checksum raises contradiction count to 3");
+    expect(c3[2].firstId == "clue_igor_death_cert" &&
+               c3[2].secondId == "clue_miko_cache_checksum",
+           "miko checksum contradicts death cert");
+
+    // Symbiosis adaptation checks
+    AuroraSim::SymbiosisState sym;
+    expect(sym.mode == AuroraSim::CampaignMode::FreeFlight, "default mode FreeFlight");
+    expect(sym.guidance == AuroraSim::GuidanceLevel::StandardAssisted, "default guidance assisted");
+    expect(sym.style == AuroraSim::InvestigationStyle::Undecided, "default style undecided");
+    expect(!sym.canUnlockCleanTelemetryEnding(board), "locked before miko mismatch found");
+
+    sym.recordChannel14Clarity(std::numeric_limits<double>::quiet_NaN());
+    expectNear(sym.channel14PeakClarity, 0.0, 1e-12, "NaN clarity ignored");
+    sym.recordChannel14Clarity(1.7);
+    expectNear(sym.channel14PeakClarity, 1.0, 1e-12, "clarity clamped to 1.0");
+    sym.recordChannel14Clarity(0.4);
+    expectNear(sym.channel14PeakClarity, 1.0, 1e-12, "peak clarity preserved");
+
+    expect(sym.evaluateDelta4Breach(88.0, true, false) == AuroraSim::BreachOutcome::Contained,
+           "high pressure + sealed hatch => Contained");
+    expect(sym.evaluateDelta4Breach(std::numeric_limits<double>::quiet_NaN(), false, false) ==
+               AuroraSim::BreachOutcome::Contained,
+           "NaN pressure keeps prior breach outcome");
+    expect(sym.evaluateDelta4Breach(45.0, false, false) == AuroraSim::BreachOutcome::PartialLoss,
+           "mid pressure => PartialLoss");
+    expect(sym.evaluateDelta4Breach(5.0, false, true) == AuroraSim::BreachOutcome::PartialLoss,
+           "low pressure + suit => PartialLoss");
+    expect(sym.evaluateDelta4Breach(5.0, false, false) == AuroraSim::BreachOutcome::EmergencyEvac,
+           "low pressure + unsuited => EmergencyEvac");
+
+    sym.mikoChecksumMismatchFound = true;
+    sym.mikoCacheIntact = true;
+    expect(!sym.canUnlockCleanTelemetryEnding(board), "locked on EmergencyEvac");
+
+    sym.evaluateDelta4Breach(82.0, true, false);
+    sym.mikoCacheIntact = false;
+    expect(!sym.canUnlockCleanTelemetryEnding(board), "locked when miko cache corrupted");
+
+    sym.mikoCacheIntact = true;
+    expect(sym.canUnlockCleanTelemetryEnding(board), "Clean Telemetry unlocked when all met");
 }
 
 void testDialogueSessions() {
@@ -176,7 +223,7 @@ void testDialogueSessions() {
 
 int main() {
     testRadioSpectrum();
-    testClueBoard();
+    testClueBoardAndSymbiosis();
     testDialogueSessions();
     std::cout << "native-narrative-campaign: " << gChecks << " checks passed\n";
     return 0;
