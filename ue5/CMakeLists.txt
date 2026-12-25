@@ -57,6 +57,11 @@ aurora_configure_target(aurora-physics-audit)
 target_include_directories(aurora-physics-audit PRIVATE Aurora/Source/Aurora/Public)
 add_test(NAME native-physics-audit COMMAND aurora-physics-audit)
 
+add_executable(aurora-narrative-test tests/narrative-test.cpp)
+aurora_configure_target(aurora-narrative-test)
+target_include_directories(aurora-narrative-test PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME native-narrative-campaign COMMAND aurora-narrative-test)
+
 add_executable(drift-demo examples/drift.cpp)
 aurora_configure_target(drift-demo)
 target_include_directories(drift-demo PRIVATE Aurora/Source/Aurora/Public)

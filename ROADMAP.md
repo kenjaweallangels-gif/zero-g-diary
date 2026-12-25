@@ -8,7 +8,7 @@ Zero G Diary is built in grounded, test-verified increments. Rather than abstrac
 
 ## Released / Active Foundations
 - **Gen 1 · Laptop Edition (`1.8.0-rc.4`)** — Three.js 0.186 + WebGL 2 + Electron 44 (`497 MiB` AppImage). Runs on laptops and integrated GPUs.
-- **Gen 2 · Portable C++17 Core** — 28 dependency-free headers verified by **9 CTest suites** (`g++`, `clang++`, `MSVC`) plus `drift-demo` CSV experiment (including recent R4 EVA radiator servicing / two-body impact physics and VECTOR training breach gas-loss clamp).
+- **Gen 2 · Portable C++17 Core** — 29 dependency-free headers verified by **10 CTest suites** (`g++`, `clang++`, `MSVC`) plus `drift-demo` CSV experiment (including R4 EVA radiator servicing / two-body impact physics, VECTOR training breach gas-loss clamp, and `NarrativeCore.h` / `native-narrative-campaign` for *Kepler Shift*).
 - **Gen 2 · UE5 Public Alpha (`0.3.0-alpha.2`, Linux x64)** — Native UE 5.8.3 (`Vulkan SM6`, Win64 scripts ready): Istok laboratory, optical photometer (`900 s` eclipse curve), Meridian living quarters, privacy doors, drawers, H1 cockpit with live telemetry, body/eye alignment fix, portal-aware lighting culling, and `1,140/1,140` runtime checks.
 
 ---
@@ -35,7 +35,7 @@ Zero G Diary is built in grounded, test-verified increments. Rather than abstrac
 - **Human & AI Crew (Miko)**: Reactive NPC crewmates and AI companion Miko who monitor diagnostics and assist with repairs.
 
 ## Phase 5 · Narrative Story Mode & Planetary Expeditions (`0.8.0`–`1.0.0`)
-- **Story Campaign ("Diary of Zero G")**: Grounded hard-sci-fi narrative *(creator's detailed story concept will be integrated here next)*.
+- **Story Campaign — *Kepler Shift* («Сдвиг Кеплера»):** Hard-sci-fi detective thriller spanning **Prologue** (LEO *Zarya-2*, *Sokol* tug, *Delta-4* docking breach, Channel 14 `104.5 MHz`), **Act I** (GEO *Horizon* / Helios, physical vs digital clue contradictions), **Act II** (*Atlant* courier run Moon → Mars, lunar clinic stealth & social mystery), and **Act III** (*Ark* at Europa, informational "memory mirror", **3 endings**), with UE5 World Partition Data Layers (`DL_CleanStation` / `DL_AnomalyRuin`). Specs & data: **[EN](docs/narrative/KEPLER-SHIFT-EN.md)** · **[RU](docs/narrative/KEPLER-SHIFT-RU.md)**.
 - **Lunar, Mars & Venus Expeditions**: Powered descent, surface EVA on lunar regolith, and high-energy atmospheric reentry.
 - **Cooperative Multiplayer (1–5 Players)**: Multi-role crew (*Commander, Flight Engineer, EVA Specialist, Observatory/Navigation Officer, Medical/Life-Support*), shared persistent state, drop-in NPC replacement.
 - **100+ Deep-Space Destinations & Relativistic Proper Time**: Long-duration interplanetary & relativistic transit catalogs with light-delay communications.

@@ -3,13 +3,13 @@
 [![CI](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml/badge.svg)](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
 
-**[Русская версия (README-RU.md)](README-RU.md)** · **[Roadmap (EN/RU)](ROADMAP.md)** · **[Releases](https://github.com/kenjaweallangels-gif/zero-g-diary/releases)** · **[Contributing](CONTRIBUTING.md)**
+**[Русская версия (README-RU.md)](README-RU.md)** · **[Story Concept (*Kepler Shift*)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Roadmap (EN/RU)](ROADMAP.md)** · **[Releases](https://github.com/kenjaweallangels-gif/zero-g-diary/releases)** · **[Contributing](CONTRIBUTING.md)**
 
 > *Step outside a one-millimeter pressure hull into real orbital silence — experience both the breathtaking Overview Effect of a fragile blue Earth and the honest, primal fear of the abyss.*
 
 **Zero G Diary (*Orbital Station Aurora*)** is an open-source (**ISC**), hard-science orbital spaceflight simulator built across **two cross-verified generations**:
 1. **Generation 1 — Laptop / Web Edition (`1.8.0-rc.4`)**: lightweight **Three.js 0.186 / WebGL 2 / Vite 8 / Electron 44** simulator that runs right in a browser or on integrated laptop GPUs (`497 MiB` AppImage).
-2. **Generation 2 — Portable C++17 Simulation Core + Unreal Engine 5.8.3 Alpha (`0.3.0-alpha.2`)**: dependency-free C++17 physics headers (9 cross-verified CTest suites + CLI experiment, compiles on Linux, macOS, and Windows with no UE5 required) driving the native UE5 Vulkan SM6 / DX12 client.
+2. **Generation 2 — Portable C++17 Simulation Core + Unreal Engine 5.8.3 Alpha (`0.3.0-alpha.2`)**: dependency-free C++17 physics & narrative headers (10 cross-verified CTest suites + CLI experiment, compiles on Linux, macOS, and Windows with no UE5 required) driving the native UE5 Vulkan SM6 / DX12 client.
 
 | | |
 |---|---|
@@ -28,7 +28,15 @@ Most space games turn orbit into weightless fantasy: instant thruster turns, mag
 - **The Greatness & Fragility of Orbit:** Inside the *Istok* observatory laboratory, dimming the room lights lets your eyes adapt until the ESO Milky Way dust lanes, green ~90 km airglow limb, and cataloged stars emerge above Earth.
 - **Verifiable Real Physics:** 24 H1 RCS nozzles integrated via RK4, dual-chamber airlock thermodynamics, cabin gas and power buses, rotating-ring Coriolis motion, NASA/JPL Horizons ephemeris interpolation, and reproducible cross-language tests.
 
-> **Note:** A detailed creator-authored **narrative campaign concept** is being prepared and will be added to [ROADMAP.md](ROADMAP.md) and linked Issues next.
+## Story Campaign Concept: *Kepler Shift* («Сдвиг Кеплера»)
+
+Zero G Diary's planned narrative campaign turns the simulator's real orbital instruments (handheld radio deck, 6-DoF movement, physical grab, depressurization gauges) into tools of survival and forensic investigation across **a Prologue + 3 Acts**:
+
+- **Prologue (LEO · *Zarya-2*, *Sokol* tug, *Delta-4*):** warm orbital routine, rapport with Lena, a **Memory Anchor** choice, early Channel 14 (`104.5 MHz`) interference, and a docking breach.
+- **Act I (GEO · *Horizon* / Helios):** survivors are rescued while colleagues vanish from official records as "killed in the accident" — forcing you to weigh physical evidence (Igor's broken watch) against digital logs (death certificate, cafeteria log #402).
+- **Act II (*Atlant* · Moon → Mars) & Act III (*Ark* · Europa):** interplanetary courier runs, stealth/social mystery, seamless reality shifts (`World Partition Data Layers`), and **3 endings** (*Protocol of Silence*, *Evacuation*, *The Shift*).
+
+Read the full spec and data assets: **[English (KEPLER-SHIFT-EN.md)](docs/narrative/KEPLER-SHIFT-EN.md)** · **[Русский (KEPLER-SHIFT-RU.md)](docs/narrative/KEPLER-SHIFT-RU.md)** · **[`prologue_scenes.json`](docs/narrative/prologue_scenes.json)** · **[`clues_database.json`](docs/narrative/clues_database.json)**.
 
 ---
 
@@ -44,7 +52,7 @@ npm run dev     # opens local Vite server at http://127.0.0.1:5173/
 ```
 
 ### 2. Build & Test the Portable C++17 Simulation Core (`CMake 3.16+`, Linux / macOS / Windows)
-All core orbital physics, 24-thruster flight dynamics, airlocks, observatory interlocks, power buses, radio dialogue, medical transfer, and radiator breach physics compile standalone with zero game-engine dependency:
+All core orbital physics, 24-thruster flight dynamics, airlocks, observatory interlocks, power buses, radio dialogue, medical transfer, radiator breach physics, and *Kepler Shift* narrative/clue/spectrum mechanics compile standalone with zero game-engine dependency:
 ```bash
 cmake -S ue5 -B build
 cmake --build build --parallel 2
@@ -62,7 +70,7 @@ Download ready-to-run builds and verify `SHA256SUMS.txt` on the **[Releases page
 | Edition / Platform | Available Now | Not Yet Built / Pending |
 |---|---|---|
 | **Gen 1 · Laptop Edition `1.8.0-rc.4` (Linux x64)** | Ready in Releases: `orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage` (`497 MiB`, `SHA256SUMS.txt`) | Windows `.exe` and macOS `.dmg` prebuilt binaries not uploaded (build scripts `npm run dist:win` / `dist:mac` included) |
-| **Gen 2 · Portable C++17 Core (Linux / Windows)** | Source included + automated GitHub Actions CI (`g++`, `clang++`, `MSVC`, 9/9 CTest + `drift-demo`) | Standalone packaged library/release tarball optional |
+| **Gen 2 · Portable C++17 Core (Linux / Windows)** | Source included + automated GitHub Actions CI (`g++`, `clang++`, `MSVC`, 10/10 CTest + `drift-demo`) | Standalone packaged library/release tarball optional |
 | **Gen 2 · UE5 Public Alpha `0.3.0-alpha.2` (Linux x64, Vulkan SM6)** | Ready in Releases (pre-release): `.deb` (`1.11 GB`), `.tar.gz` (`1.18 GB`), `SHA256SUMS.txt` | Owner visual acceptance of the body/eye fix still pending feedback |
 | **Gen 2 · UE5 Public Alpha `0.3.0-alpha.2` (Windows x64, DX12/DX11)** | Packaging scripts ready (`ue5/tools/package-windows.ps1`, `installer-windows.nsi`, `release-alpha-windows.yml`) | **No prebuilt `.exe`/`.zip` yet** — requires a Windows 10/11 build host with UE 5.8.3 + VS 2022 + NSIS 3 |
 | **UE5 macOS / OpenXR VR / `0.4.0`–`1.0.0` milestones** | Tracked in [ROADMAP.md](ROADMAP.md) and Issues | Planned, not yet built |
@@ -86,13 +94,15 @@ zero-g-diary/
 ├── .github/
 │   ├── workflows/ci.yml           # Cross-platform CI (g++, clang++, Windows MSVC, Node 20)
 │   └── ISSUE_TEMPLATE/            # Bug report & feature request templates
-├── docs/media/                    # 1080p screenshots from UE5 alpha
+├── docs/
+│   ├── media/                     # 1080p screenshots from UE5 alpha
+│   └── narrative/                 # Kepler Shift concept (EN/RU), scenes, clues, characters, art prompts
 ├── src/ + public/ + desktop/      # Gen 1: Three.js / WebGL 2 / Vite 8 / Electron 44
 ├── tools/astro-test.mjs           # Gen 1 orbital mechanics & clock test suite
 └── ue5/
     ├── CMakeLists.txt             # Standalone C++17 build (no UE5 required)
-    ├── Aurora/Source/Aurora/Public/ # 28 dependency-free C++17 simulation headers
-    ├── tests/                     # 9 CTest parity & physics audit suites
+    ├── Aurora/Source/Aurora/Public/ # 29 dependency-free C++17 simulation & narrative headers
+    ├── tests/                     # 10 CTest parity, physics audit & narrative suites
     ├── reference/                 # Reference headers & JSON orbit fixtures
     ├── examples/drift.cpp         # Minimal CSV experiment comparing vacuum vs cabin air drag
     └── tools/                     # Linux .deb/.tar.gz & Windows NSIS packaging scripts
