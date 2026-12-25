@@ -1,0 +1,91 @@
+/* A bounded flight strip: labels stay with their units, and only actual faults
+   use alarm colours. No decorative health bars or implied nominal systems. */
+.context-indicators .context-rail{width:min(930px,calc(100% - 40px));gap:7px;align-items:start}
+.context-indicators .context-card{padding:6px 12px 5px;border:1px solid #8baebb38;border-top-color:#9dc8d063;border-radius:5px;background:linear-gradient(115deg,#0a1924ec,#0b1c28d6);box-shadow:0 4px 16px #0003;--instrument:#b2dce9}
+.context-indicators .context-card[data-subject="actor"]{--instrument:#b7d8d1}
+.context-indicators .context-card[data-subject="ship"]{--instrument:#c3d3ed}
+.context-indicators .context-card-header{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0;margin-bottom:4px}
+.context-indicators .context-card-title{margin:0;font-size:9px;font-weight:600;letter-spacing:.14em;line-height:1.2;color:#b8cbd5;flex:none}
+.context-indicators .context-card-status{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#c9dce3;font-size:9px;line-height:1.2;text-align:right}
+.context-indicators .context-card-value{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-weight:400;white-space:normal;overflow:visible}
+.context-indicators .context-metric{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.context-indicators .context-metric-label{font-size:10px;line-height:1.2;color:#9fb7c4;white-space:nowrap}
+.context-indicators .context-metric-reading{display:flex;align-items:baseline;gap:4px;max-width:100%;white-space:nowrap;color:var(--instrument);font-family:var(--mono);font-variant-numeric:tabular-nums}
+.context-indicators .context-metric-number{font-size:19px;line-height:1.15;font-weight:500;letter-spacing:-.045em}
+.context-indicators .context-metric-unit{font-size:10px;color:#acc0ca}
+.context-indicators .context-metric[data-known="false"] .context-metric-number{color:#8e9ca7}
+.context-indicators .context-card-detail{margin-top:4px;min-height:13px;font:10px/1.3 "Segoe UI",Roboto,Arial,sans-serif;color:#aac0cb}
+.context-indicators .context-card[data-tone="warning"]{border-color:#e9b6699e}
+.context-indicators .context-card[data-tone="warning"] .context-card-detail{color:#ffd699}
+.context-indicators .context-card[data-tone="alert"]{border-color:#ef9989bb}
+.context-indicators .context-card[data-tone="alert"] .context-card-status{color:#ffb7a9;font-weight:700}
+.context-indicators .context-camera{text-align:right;font-size:10px;line-height:1.2;letter-spacing:.02em;color:#b4c8d1;padding-right:3px}
+.context-indicators .context-actions{gap:4px;padding:5px;border-radius:7px;border-color:#9cbac63d;background:#091823eb;box-shadow:0 5px 18px #0004}
+.context-indicators .context-actions .context-action{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 11px;background:transparent;border-color:transparent;border-radius:4px;color:#cbdde6;font-size:11px;min-height:34px}
+.context-indicators .context-actions .context-instruments{background:#213e49;border-color:#7aafb357;min-width:120px;color:#dcf1f1}
+.context-indicators .context-actions .context-cut{color:#ffda9e;border-color:#dbb4784a}
+.context-indicators .context-action:hover:enabled{background:#29434e;border-color:#94bdc5}
+.context-indicators .context-action:disabled{opacity:.45}
+.context-indicators .context-shortcut{font:9px/1 var(--mono);color:#91aab8;border:1px solid #adc6d033;min-width:16px;padding:3px;border-radius:3px}
+.context-indicators .context-action[aria-pressed="true"]{border-color:#a3d9cd;background:#20413f}
+@media(max-width:1000px){
+ .context-indicators .context-card{padding-left:10px;padding-right:10px}
+ .context-indicators .context-card-title{font-size:8px;letter-spacing:.1em}
+ .context-indicators .context-card-status{font-size:8px}
+ .context-indicators .context-metric-number{font-size:16px}
+ .context-indicators .context-card-value{gap:8px}
+ .context-indicators .context-actions .context-action{gap:5px;padding:7px 8px}
+}
+@media(max-width:760px){
+ .context-indicators .context-rail{width:calc(100% - 24px);gap:5px}
+ .context-indicators .context-card{padding:7px 8px}
+ .context-indicators .context-card-header{gap:3px;margin-bottom:5px}
+ .context-indicators .context-card-title{font-size:8px;letter-spacing:.04em}
+ .context-indicators .context-card-status{font-size:8px;max-width:52%}
+ .context-indicators .context-metric-label{font-size:9px}
+ .context-indicators .context-metric-number{font-size:14px}
+ .context-indicators .context-metric-unit{font-size:9px}
+ .context-indicators .context-card-detail{font-size:9px}
+ .context-indicators .context-shortcut{display:none}
+ .context-indicators .context-actions .context-action{padding:8px;font-size:10px}
+ .context-indicators .context-actions .context-optional{display:none}
+ .context-indicators .context-actions .context-instruments{min-width:105px}
+}
+@media(max-width:560px){
+ .context-indicators .context-card{padding:6px}
+ .context-indicators .context-card-header{display:block;margin-bottom:5px}
+ .context-indicators .context-card-status{display:block;max-width:none;text-align:left;margin-top:3px}
+ .context-indicators .context-card-value{display:flex;flex-direction:column;gap:4px}
+ .context-indicators .context-metric{flex-direction:row;align-items:baseline;justify-content:space-between;gap:3px}
+ .context-indicators .context-metric-label{font-size:8px}
+ .context-indicators .context-metric-reading{gap:2px}
+ .context-indicators .context-metric-number{font-size:11px}
+ .context-indicators .context-metric-unit{font-size:8px}
+ .context-indicators .context-card-detail{margin-top:5px;font-size:9px}
+}
+@media(max-width:370px){
+ .context-indicators .context-metric{flex-direction:column;align-items:flex-start;gap:1px}
+ .context-indicators .context-metric-number{font-size:13px}
+}
+@media(max-height:400px){
+ .context-indicators .context-rail{top:6px}
+ .context-indicators .context-card{padding-top:5px;padding-bottom:5px}
+ .context-indicators .context-card-header{margin-bottom:3px}
+ .context-indicators .context-card-detail{display:none}
+ .context-indicators .context-metric{gap:1px}
+ .context-indicators .context-metric-label{font-size:8px}
+ .context-indicators .context-metric-number{font-size:13px}
+ .context-indicators .context-actions .context-action{min-height:29px;padding:5px 8px}
+}
+@media(max-width:560px) and (max-height:400px){
+ .context-indicators .context-card{padding-top:4px;padding-bottom:4px}
+ .context-indicators .context-card-header{display:flex;margin-bottom:4px}
+ .context-indicators .context-card-status{margin:0;max-width:50%;font-size:7px}
+ .context-indicators .context-card-title{font-size:7px}
+ .context-indicators .context-card-value{gap:2px}
+ .context-indicators .context-metric-number{font-size:10px}
+}
+@media(max-width:370px) and (max-height:400px){
+ .context-indicators .context-metric{flex-direction:row}
+ .context-indicators .context-metric-label,.context-indicators .context-metric-unit{font-size:7px}
+}

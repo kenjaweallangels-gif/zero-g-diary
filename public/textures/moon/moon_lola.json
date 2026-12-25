@@ -1,0 +1,10 @@
+{
+  "source": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004720/ldem_16_uint.tif",
+  "sha256": "45a2b32d56e81ed30db07fead8abc842b249b6511219d9ca2c53f81bc2dc5d62",
+  "referenceRadiusM": 1737400.0,
+  "minimumHeightM": -8981.5,
+  "maximumHeightM": 10622.0,
+  "fullDiscReflectance": 0.5091168633585939,
+  "targetGeometricAlbedo": 0.12,
+  "reflectanceScale": 0.23570226923612744
+}

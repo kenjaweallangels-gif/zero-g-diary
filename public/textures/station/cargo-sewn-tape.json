@@ -1,0 +1,36 @@
+{
+  "generator": "tools/bake-sewn-tape.py",
+  "licence": "project ISC",
+  "size": [
+    1024,
+    512
+  ],
+  "tileMeters": [
+    0.027,
+    0.012
+  ],
+  "nominalPitchMeters": 0.0045,
+  "rows": 2,
+  "nominalThreadReliefMeters": 0.00011,
+  "normalConvention": "OpenGL+Y; PNG rows down, Texture.flipY=true",
+  "normalReliefOnly": true,
+  "rgbaMipBytes": 8388608,
+  "files": {
+    "albedo": {
+      "file": "cargo_sewn_tape_albedo.png",
+      "sha256": "711e8bfec10aada98034f579d4c080abf172f1959f7f8ef38da446b37f871776",
+      "bytes": 25026
+    },
+    "normal": {
+      "file": "cargo_sewn_tape_normal.png",
+      "sha256": "d22889ee68e63ea246eb99dd645ab14a4c4d411feb5ef092e2c745d14bcaee7e",
+      "bytes": 44161
+    },
+    "orm": {
+      "file": "cargo_sewn_tape_orm.png",
+      "sha256": "57532373ebbb2d8cd5ed059ad837633ff917847f108b30ef5076ca7347dbef14",
+      "bytes": 23019
+    }
+  },
+  "reference": "NASA iss067e379057 and ESA/NASA Inside Leonardo: assembled soft-goods class only. Stitch/tape scales and finish authored, not measured from those photographs."
+}

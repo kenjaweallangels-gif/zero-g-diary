@@ -1,0 +1,21 @@
+{
+  "asset": "EVA-07",
+  "source": "art-source/suits/ev07",
+  "originalSource": "/media/data/Projects/orbital-station/new/скафандр",
+  "processing": "Byte-identical copies of user-provided static GLBs. Runtime hides Suit_Interior and shares geometry/textures across four mounts. No rig, animation or third-party asset rights are invented.",
+  "rights": "Existing project intake accepts this user-provided model for M2/M4. No separate asset redistribution licence is present in SOURCE.json; the included Three.js MIT licence applies to that library. This source integration does not assert new publication/release clearance.",
+  "files": {
+    "Astronaut_LOD0.glb": {
+      "sha256": "ba2939a45feb632587e368061e51de4ad642e0fdfc3d67ab54a6c5dc81235795",
+      "bytes": 9310992
+    },
+    "Astronaut_LOD1.glb": {
+      "sha256": "de3ae0ec774c499d7956677efedb7e81410f2900d1d6850b1e2896864c2a6c63",
+      "bytes": 3671292
+    },
+    "Astronaut_LOD2.glb": {
+      "sha256": "7d38e1240bd69649bb827ede6633614686a8c51bd02cc926dd21e13cf4918788",
+      "bytes": 1339564
+    }
+  }
+}

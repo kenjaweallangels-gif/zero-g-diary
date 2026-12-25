@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cpp-core:
+    name: C++17 Core (${{ matrix.label }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: Ubuntu g++
+            os: ubuntu-24.04
+            compiler: g++
+          - label: Ubuntu clang++
+            os: ubuntu-24.04
+            compiler: clang++
+          - label: Windows MSVC
+            os: windows-latest
+            compiler: ""
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Configure (POSIX)
+        if: runner.os != 'Windows'
+        run: cmake -S ue5 -B build -DCMAKE_CXX_COMPILER=${{ matrix.compiler }} -DCMAKE_BUILD_TYPE=Release
+      - name: Configure (Windows)
+        if: runner.os == 'Windows'
+        run: cmake -S ue5 -B build
+      - name: Build
+        run: cmake --build build --config Release --parallel 2
+      - name: Test (9 CTest suites)
+        run: ctest --test-dir build -C Release --output-on-failure --no-tests=error
+      - name: Run drift-demo CSV experiment (POSIX)
+        if: runner.os != 'Windows'
+        run: ./build/drift-demo | head -n 10
+      - name: Run drift-demo CSV experiment (Windows)
+        if: runner.os == 'Windows'
+        run: .\build\Release\drift-demo.exe | Select-Object -First 10
+
+  web-laptop:
+    name: Web / Laptop Edition (Three.js + Vite)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

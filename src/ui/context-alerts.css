@@ -1,0 +1,32 @@
+.context-alerts{position:absolute;right:20px;bottom:88px;width:min(300px,calc(100vw - 40px));z-index:12;pointer-events:none;color:#efd3a8}
+.context-alerts[hidden],.context-alerts [hidden]{display:none!important}
+.context-alert-toggle{display:flex;align-items:center;gap:8px;width:100%;min-height:36px;padding:6px 9px;text-align:left;border:1px solid #b9955c;border-radius:6px;background:#111d27f5;pointer-events:auto}
+.context-alert-count{flex:none;min-width:20px;padding:2px 4px;border-radius:3px;background:#73552b;font:10px var(--mono);text-align:center;white-space:nowrap}
+.context-alert-title{font-size:11px;line-height:1.3}
+.context-alerts[data-level="alert"]{color:#ffc3b7}.context-alerts[data-level="alert"] .context-alert-toggle{border-color:#cc8372}.context-alerts[data-level="alert"] .context-alert-count{background:#713d32}
+.context-alert-toggle:focus-visible{outline:2px solid #d9eee9;outline-offset:2px}
+.context-alert-list{position:absolute;bottom:100%;right:0;width:100%;max-height:min(260px,calc(100vh - 200px));overflow:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:6px;padding:8px;margin:0 0 6px;list-style:none;background:#0b1723fa;border:1px solid #54707e;border-radius:7px;pointer-events:auto;scrollbar-width:thin}
+.context-alert-list li{padding:6px 4px;border-bottom:1px solid #56708050;color:#e9c994}.context-alert-list li[data-level="alert"]{color:#ffc3b7}
+.context-alert-list strong,.context-alert-list span{display:block;font-size:11px;line-height:1.4}.context-alert-list span{color:#b6c9d4;margin-top:3px}
+.hud.has-context-alerts.deck-active[data-mode] .nt{bottom:142px}
+.hud.has-context-alerts.deck-active.panels-open .pilot-panel,.hud.has-context-alerts.deck-active.panels-open .obs:not(.pilot-panel),.hud.has-context-alerts .context-helmet-instruments{bottom:142px}
+.hud.has-context-alerts.deck-active .helmet .warnings{display:none}
+@media(max-width:760px){
+ .context-alerts{right:12px;bottom:78px;width:min(300px,calc(100vw - 24px))}
+ .hud.has-context-alerts.deck-active[data-mode] .nt{bottom:132px}
+ .hud.has-context-alerts.deck-active.panels-open .pilot-panel,.hud.has-context-alerts.deck-active.panels-open .obs:not(.pilot-panel),.hud.has-context-alerts .context-helmet-instruments{bottom:132px}
+}
+@media(max-height:400px){
+ .context-alerts{bottom:52px;right:12px;width:min(300px,calc(100vw - 24px))}
+ .context-alert-toggle{min-height:28px;padding:4px 7px}.context-alert-title{font-size:10px}
+ .context-alert-list{max-height:calc(100vh - 110px)}
+ .hud.has-context-alerts.deck-active[data-mode] .nt{bottom:100px}
+ .hud.has-context-alerts.deck-active.panels-open .pilot-panel,.hud.has-context-alerts.deck-active.panels-open .obs:not(.pilot-panel),.hud.has-context-alerts .context-helmet-instruments{bottom:100px}
+}
+
+/* A very short window cannot contain a fixed footer, tabs and live warning.
+   Keep the entire instrument sheet scrollable so no command is clipped. */
+@media(max-height:280px){
+ .hud.has-context-alerts.deck-active.panels-open .pilot-panel{display:block;overflow-y:auto}
+ .hud.has-context-alerts .pilot-panel .pilot-content{overflow:visible}
+}

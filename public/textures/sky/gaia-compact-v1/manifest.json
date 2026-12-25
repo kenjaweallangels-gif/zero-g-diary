@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-07T23:32:42.283648+03:00",
+  "source": "/media/data/Projects/orbital-station/development/aurora/art-source/sky-repair/milkyway_2020_16k.exr",
+  "sourceSha256": "9d60e58075bcbce9cd03f8115e5635533a0a910007348a485755630a3927b97a",
+  "sourcePage": "https://svs.gsfc.nasa.gov/4851/",
+  "credit": "NASA/GSFC/SVS; ESA/Gaia/DPAC; Ernie Wright",
+  "inputSize": [
+    16384,
+    8192
+  ],
+  "inputOrigin": "lower-left",
+  "frame": "ICRF/J2000 equatorial axes, same axes as catalogue",
+  "size": 1536,
+  "samplesPerPixel": 4,
+  "linearLightFiltering": true,
+  "displayEncoding": "sRGB JPEG97,4:4:4",
+  "sampledLinearRange": [
+    0.0,
+    0.612499901580223
+  ],
+  "runtimeRgba8MipBytes": 75497424,
+  "faces": [
+    {
+      "face": "px",
+      "bytes": 695963,
+      "sha256": "ea9a73c37ff276bab9e826a1711867e256468c1eba6f514eeada72bbdf718c42"
+    },
+    {
+      "face": "nx",
+      "bytes": 673896,
+      "sha256": "80cedadc6915030cb8685409952d00816df41d41b95642ba58d52d3e8daebba5"
+    },
+    {
+      "face": "py",
+      "bytes": 852723,
+      "sha256": "6643cdc0d32788f00221b9ee3750c43aba9db1435302ff74a64195b9a823fbd0"
+    },
+    {
+      "face": "ny",
+      "bytes": 920319,
+      "sha256": "6e1e0635d53955be53357164486c3f43841accbcde74a3fc087a217ebc51ab19"
+    },
+    {
+      "face": "pz",
+      "bytes": 845637,
+      "sha256": "551ff564cc69ff91bbb6365c9dcdb67526f80e89cf08e45d5cb0450a4a679f5f"
+    },
+    {
+      "face": "nz",
+      "bytes": 905531,
+      "sha256": "1085fff71c640b51fac19b106fd76c61f1c425b5a9051263bf48c9d521a9d28f"
+    }
+  ],
+  "bakeToolSha256": "ad88d0afc5766054221718190785376e4292a20203af1ccab41856e5c584421d",
+  "limitations": "Display sampling, not an absolute radiance calibration. Source omits Hipparcos/Tycho; base points cover only current magnitude8 catalogue. No new observations or invented nebulae. Whole GPU budget and native visual/performance acceptance remain open."
+}

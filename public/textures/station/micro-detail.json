@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "generator": "tools/bake_surface_microdetail.py",
+  "packing": "R normal-X, G normal-Y, B roughness, A cavity-AO",
+  "profiles": {
+    "paint": {
+      "file": "micro_paint.png",
+      "source": "int_plastic",
+      "width": 1024,
+      "height": 1024,
+      "tileMeters": 0.045,
+      "normalStrength": 0.16,
+      "texelsPerMeter": 22755.555555555555,
+      "rgbaMipBytes": 5592405
+    },
+    "metal": {
+      "file": "micro_metal.png",
+      "source": "metal_brushed",
+      "width": 1024,
+      "height": 1024,
+      "tileMeters": 0.06,
+      "normalStrength": 0.2,
+      "texelsPerMeter": 17066.666666666668,
+      "rgbaMipBytes": 5592405
+    },
+    "cloth": {
+      "file": "micro_cloth.png",
+      "source": "beta_cloth",
+      "width": 1024,
+      "height": 1024,
+      "tileMeters": 0.08,
+      "normalStrength": 0.32,
+      "texelsPerMeter": 12800.0,
+      "rgbaMipBytes": 5592405
+    },
+    "foil": {
+      "file": "micro_foil.png",
+      "source": "mli_silver",
+      "width": 1024,
+      "height": 1024,
+      "tileMeters": 0.24,
+      "normalStrength": 0.18,
+      "texelsPerMeter": 4266.666666666667,
+      "rgbaMipBytes": 5592405
+    },
+    "rubber": {
+      "file": "micro_rubber.png",
+      "source": "int_plastic",
+      "width": 1024,
+      "height": 1024,
+      "tileMeters": 0.035,
+      "normalStrength": 0.12,
+      "texelsPerMeter": 29257.142857142855,
+      "rgbaMipBytes": 5592405
+    }
+  }
+}

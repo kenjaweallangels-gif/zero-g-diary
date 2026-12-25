@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "configuration": {
+    "radiusKm": 6371,
+    "topKm": 6471,
+    "rayleighHeightKm": 8,
+    "mieHeightKm": 1.2,
+    "columnsWidth": 512,
+    "columnsHeight": 256,
+    "multipleWidth": 64,
+    "multipleHeight": 32,
+    "sunRadiusRad": 0.00465,
+    "groundAlbedo": 0.1,
+    "path": "data/atmosphere/earth-v1/"
+  },
+  "format": "Little-endian Float32 RGBA;RGBdensity columns/km or isotropic unit-solar radiance;Aunused",
+  "files": {
+    "columns.f32": {
+      "bytes": 2097152,
+      "sha256": "605b1c3a94ec5e94b29d3254813dd45146a360101fb11923f7dde0284f9a45aa"
+    },
+    "multiple.f32": {
+      "bytes": 32768,
+      "sha256": "304c8922523160850cdbd4945d809943003887f81f61a5d76193e547b9de7b03"
+    }
+  },
+  "builderSha256": "6f8b8b43fb9cd2b4ec709c9a54ea3d922c4fc2ea89a558d8e6a14393bf1da370",
+  "sourceSha256": "0578a9a0576d8479f341ceefeeb622a8d0f507cdb59f1ae98f8656bf7f8a493d",
+  "multiple": {
+    "maximumResponse": 0.3616536051359972,
+    "pathSamples": 64,
+    "azimuthSamples": 16,
+    "polarSamples": 16
+  },
+  "references": [
+    "https://ebruneton.github.io/precomputed_atmospheric_scattering/atmosphere/functions.glsl",
+    "https://sebh.github.io/publications/egsr2020.pdf"
+  ],
+  "scope": "Authored clear-air RGB profile and isotropic multiple-scattering closure. Not live weather or full spectral/3D radiative transfer.",
+  "wallSeconds": 11.77
+}

@@ -1,0 +1,62 @@
+cmake_minimum_required(VERSION 3.16)
+project(ZeroGDiaryCore LANGUAGES CXX)
+enable_testing()
+
+function(aurora_configure_target target)
+  target_compile_features(${target} PRIVATE cxx_std_17)
+  if(MSVC)
+    target_compile_options(${target} PRIVATE /W4 /utf-8)
+    target_compile_definitions(${target} PRIVATE _USE_MATH_DEFINES NOMINMAX)
+  else()
+    target_compile_options(${target} PRIVATE -Wall -Wextra -Werror)
+  endif()
+endfunction()
+
+add_executable(aurora-core-test tests/core-test.cpp)
+aurora_configure_target(aurora-core-test)
+target_include_directories(aurora-core-test PRIVATE Aurora/Source/Aurora/Public reference)
+add_test(NAME js-core-parity COMMAND aurora-core-test)
+
+add_executable(aurora-flight-test tests/flight-test.cpp)
+aurora_configure_target(aurora-flight-test)
+target_include_directories(aurora-flight-test PRIVATE Aurora/Source/Aurora/Public reference)
+add_test(NAME native-flight-and-airlock COMMAND aurora-flight-test)
+
+add_executable(aurora-vehicle-test tests/vehicle-test.cpp)
+aurora_configure_target(aurora-vehicle-test)
+target_include_directories(aurora-vehicle-test PRIVATE Aurora/Source/Aurora/Public reference)
+add_test(NAME js-rigid-vehicle-parity COMMAND aurora-vehicle-test)
+
+add_executable(aurora-observatory-test tests/observatory-test.cpp)
+aurora_configure_target(aurora-observatory-test)
+target_include_directories(aurora-observatory-test PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME native-observatory-interlocks COMMAND aurora-observatory-test)
+
+add_executable(aurora-quarter-test tests/quarter-test.cpp)
+aurora_configure_target(aurora-quarter-test)
+target_include_directories(aurora-quarter-test PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME js-private-quarter-shutters COMMAND aurora-quarter-test)
+
+add_executable(aurora-vector-test tests/vector-test.cpp)
+aurora_configure_target(aurora-vector-test)
+target_include_directories(aurora-vector-test PRIVATE Aurora/Source/Aurora/Public reference)
+add_test(NAME js-vector-water-and-cabin COMMAND aurora-vector-test)
+
+add_executable(aurora-pilot-radio-test tests/pilot-radio-test.cpp)
+aurora_configure_target(aurora-pilot-radio-test)
+target_include_directories(aurora-pilot-radio-test PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME native-pilot-radio-transitions COMMAND aurora-pilot-radio-test)
+
+add_executable(aurora-transfer-test tests/transfer-drill-test.cpp)
+aurora_configure_target(aurora-transfer-test)
+target_include_directories(aurora-transfer-test PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME native-medical-transfer COMMAND aurora-transfer-test)
+
+add_executable(aurora-physics-audit tests/physics-audit.cpp)
+aurora_configure_target(aurora-physics-audit)
+target_include_directories(aurora-physics-audit PRIVATE Aurora/Source/Aurora/Public)
+add_test(NAME native-physics-audit COMMAND aurora-physics-audit)
+
+add_executable(drift-demo examples/drift.cpp)
+aurora_configure_target(drift-demo)
+target_include_directories(drift-demo PRIVATE Aurora/Source/Aurora/Public)

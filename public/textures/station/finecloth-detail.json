@@ -1,0 +1,22 @@
+{
+  "generator": "tools/bake_technical_cloth.py",
+  "licence": "project ISC",
+  "file": "micro_finecloth.png",
+  "sha256": "03f7f7b18e8ea852398562e884d6de51648cd4bee2f824b73219da4780af1e14",
+  "size": 512,
+  "weave": "plain, alternating over/under",
+  "threadsPerTile": 32,
+  "tileMeters": 0.0112,
+  "yarnPitchMeters": 0.00035,
+  "nominalReliefMeters": 2.2e-05,
+  "packing": "normalXY/roughness/AO",
+  "normalConvention": "OpenGL +Y, PNG rows down, Texture.flipY=true",
+  "roughnessMean": 0.8264705882352941,
+  "cavityMin": 0.8705882352941177,
+  "rgbaMipBytes": 1398101,
+  "reference": {
+    "url": "https://ntrs.nasa.gov/api/citations/20160000818/downloads/20160000818.pdf",
+    "pages": "Chapter VII, page 26, figures 28\u201329 (PDF page 498)",
+    "scope": "Closed weave/matte appearance only; no copied image or measured yarn/optical parameters"
+  }
+}

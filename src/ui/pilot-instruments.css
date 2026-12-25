@@ -1,0 +1,27 @@
+.pilot-workspace .pilot-tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;padding-left:12px;padding-right:12px}
+.pilot-workspace .pilot-tab{min-width:0;padding:0 4px;font-size:11px;border-radius:5px}
+.pilot-workspace .pilot-tab-body>.pilot-section:first-child{border-top:0;margin-top:0;padding-top:0}
+.pilot-workspace .pilot-page-intro{margin:0 0 12px;font-size:11px;line-height:1.5;color:var(--pilot-muted)}
+.pilot-workspace .pilot-section-title{color:#bfd7df;font-weight:600;letter-spacing:.1em}
+.pilot-workspace .pilot-throttle{margin:12px 0 8px;padding:10px;background:#10232d;border:1px solid var(--pilot-line);border-radius:6px}
+.pilot-workspace .pilot-throttle>.hp-row{margin-top:0}
+.pilot-workspace .pilot-throttle-bar{height:5px;margin:7px 0 12px}
+.pilot-workspace .pilot-power,.pilot-workspace .pilot-atmosphere{margin:10px 0;padding:8px 10px;border:1px solid var(--pilot-line);border-radius:6px;background:#10212b}
+.pilot-workspace .pilot-power>summary,.pilot-workspace .pilot-atmosphere>summary{font-size:12px;color:#d2e8ed}
+.pilot-workspace .pilot-precise{margin:12px 0}
+.pilot-workspace .pilot-manual{margin-top:12px}
+.pilot-approach{margin:12px 0 0;padding:10px;border:1px solid var(--pilot-line);border-radius:6px;background:#0a1a24}
+.pilot-approach-title,.pilot-approach-scale{font-size:10px;color:#bbd4de;line-height:1.4}
+.pilot-approach-chart{display:block;width:100%;height:160px;margin:4px 0}
+.pilot-approach-bound{fill:#0d202c;stroke:#7696a94d;stroke-width:1}
+.pilot-approach-axis{fill:none;stroke:#799fb66b;stroke-width:1;stroke-dasharray:3 4}
+.pilot-approach-port{fill:none;stroke:#aabfcd;stroke-width:1.4}
+.pilot-approach-axis-label{font:10px sans-serif;fill:#8ba8b9}
+.pilot-approach-ship{fill:#153a3b;stroke:#95e4d3;stroke-width:1.5}
+.pilot-approach-drift{stroke:#eac084;stroke-width:1.6}
+.pilot-approach-drift-end{fill:#eac084}
+@media(max-width:370px){.pilot-workspace .pilot-tabs{padding-left:8px;padding-right:8px}.pilot-workspace .pilot-tab{font-size:9px;padding:0 2px}.pilot-workspace .pilot-metric-value{font-size:16px}.pilot-workspace .hp-row{gap:6px}.pilot-workspace .hp-row .v{font-size:11px}}
+@media(max-height:400px){.pilot-workspace .pilot-tab{font-size:10px}.pilot-workspace .pilot-page-intro{margin-bottom:7px}.pilot-workspace .pilot-throttle{margin-top:8px}}
+
+.pilot-workspace .pilot-command-grid .pilot-command{gap:4px;padding-left:4px;padding-right:4px;font-size:11px}
+.pilot-approach-scale{margin-top:4px;color:#e3c79c}

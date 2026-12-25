@@ -1,0 +1,375 @@
+{
+  "schema": "aurora-telescopic-stars-v1",
+  "source": "https://raw.githubusercontent.com/ofrohn/d3-celestial/master/data/stars.14.json",
+  "sourceSha256": "8e76cd774d38f8d232cfccfb0b72d6fba5832d36eeff1f514e46c25423e2ecb8",
+  "catalogue": "XHIP: Anderson & Francis2012, distributed as d3-celestial GeoJSON",
+  "coordinateEpoch": "J2000, as supplied; no proper-motion/parallax/aberration propagation",
+  "sourceReadme": "https://github.com/ofrohn/d3-celestial#files",
+  "upstreamCatalogue": "https://cdsarc.cds.unistra.fr/viz-bin/cat/V/137D",
+  "distributionLicence": "BSD-3-Clause,Olaf Frohn,with XHIP attribution",
+  "licenceFile": "data/sky/LICENSE-d3-celestial.txt",
+  "format": "little-endian uint32 N then N float32[ra_deg,dec_deg,apparent_mag,bv]; NaN B-V means unmeasured display colour",
+  "file": "data/sky/stars_telescopic.bin",
+  "bytes": 1228884,
+  "sha256": "a2ccb64f895a0fbd444c493a02b017f4b81a9e4383854cb4903592d89cf95423",
+  "baseFile": "data/stars.bin",
+  "baseSha256": "a69e7833b3bd64222e51b55025522286432a926406c9f2e169adec159d3e03c6",
+  "baseStars": 41411,
+  "telescopicStars": 76805,
+  "combinedStars": 118216,
+  "magnitudeRange": [
+    8.01,
+    13.78
+  ],
+  "unknownColour": 1227,
+  "newNamedLinks": [
+    {
+      "id": "hip56709",
+      "hip": 56709,
+      "index": 598
+    },
+    {
+      "id": "hip92895",
+      "hip": 92895,
+      "index": 710
+    },
+    {
+      "id": "hip43674",
+      "hip": 43674,
+      "index": 957
+    },
+    {
+      "id": "hip42791",
+      "hip": 42791,
+      "index": 1312
+    },
+    {
+      "id": "hip72339",
+      "hip": 72339,
+      "index": 1400
+    },
+    {
+      "id": "hip31895",
+      "hip": 31895,
+      "index": 1631
+    },
+    {
+      "id": "hip55174",
+      "hip": 55174,
+      "index": 1718
+    },
+    {
+      "id": "hip66192",
+      "hip": 66192,
+      "index": 1746
+    },
+    {
+      "id": "hip5529",
+      "hip": 5529,
+      "index": 1932
+    },
+    {
+      "id": "hip57370",
+      "hip": 57370,
+      "index": 2507
+    },
+    {
+      "id": "hip23203",
+      "hip": 23203,
+      "index": 2773
+    },
+    {
+      "id": "hip1475",
+      "hip": 1475,
+      "index": 3045
+    },
+    {
+      "id": "hip44637",
+      "hip": 44637,
+      "index": 3203
+    },
+    {
+      "id": "hip30905",
+      "hip": 30905,
+      "index": 3527
+    },
+    {
+      "id": "hip32916",
+      "hip": 32916,
+      "index": 3537
+    },
+    {
+      "id": "hip38041",
+      "hip": 38041,
+      "index": 3565
+    },
+    {
+      "id": "hip80838",
+      "hip": 80838,
+      "index": 5610
+    },
+    {
+      "id": "hip13192",
+      "hip": 13192,
+      "index": 6193
+    },
+    {
+      "id": "hip40687",
+      "hip": 40687,
+      "index": 7459
+    },
+    {
+      "id": "hip54158",
+      "hip": 54158,
+      "index": 7882
+    },
+    {
+      "id": "hip42446",
+      "hip": 42446,
+      "index": 8624
+    },
+    {
+      "id": "hip47202",
+      "hip": 47202,
+      "index": 8642
+    },
+    {
+      "id": "hip118319",
+      "hip": 118319,
+      "index": 8908
+    },
+    {
+      "id": "hip52521",
+      "hip": 52521,
+      "index": 11593
+    },
+    {
+      "id": "hip107251",
+      "hip": 107251,
+      "index": 13460
+    },
+    {
+      "id": "hip1547",
+      "hip": 1547,
+      "index": 13939
+    },
+    {
+      "id": "hip21109",
+      "hip": 21109,
+      "index": 14819
+    },
+    {
+      "id": "hip82651",
+      "hip": 82651,
+      "index": 15023
+    },
+    {
+      "id": "hip56572",
+      "hip": 56572,
+      "index": 16672
+    },
+    {
+      "id": "hip48235",
+      "hip": 48235,
+      "index": 21827
+    },
+    {
+      "id": "hip106824",
+      "hip": 106824,
+      "index": 22892
+    },
+    {
+      "id": "hip114322",
+      "hip": 114322,
+      "index": 24185
+    },
+    {
+      "id": "hip100565",
+      "hip": 100565,
+      "index": 24622
+    },
+    {
+      "id": "hip76351",
+      "hip": 76351,
+      "index": 29332
+    },
+    {
+      "id": "hip80076",
+      "hip": 80076,
+      "index": 29764
+    },
+    {
+      "id": "hip48711",
+      "hip": 48711,
+      "index": 30093
+    },
+    {
+      "id": "hip61177",
+      "hip": 61177,
+      "index": 30989
+    },
+    {
+      "id": "hip86777",
+      "hip": 86777,
+      "index": 32012
+    },
+    {
+      "id": "hip112247",
+      "hip": 112247,
+      "index": 34687
+    },
+    {
+      "id": "hip98298",
+      "hip": 98298,
+      "index": 35072
+    },
+    {
+      "id": "hip30089",
+      "hip": 30089,
+      "index": 35255
+    },
+    {
+      "id": "hip24186",
+      "hip": 24186,
+      "index": 35673
+    },
+    {
+      "id": "hip91768",
+      "hip": 91768,
+      "index": 39431
+    },
+    {
+      "id": "hip96078",
+      "hip": 96078,
+      "index": 40659
+    },
+    {
+      "id": "hip29550",
+      "hip": 29550,
+      "index": 40861
+    },
+    {
+      "id": "hip55664",
+      "hip": 55664,
+      "index": 45664
+    },
+    {
+      "id": "hip92037",
+      "hip": 92037,
+      "index": 47175
+    },
+    {
+      "id": "hip2071",
+      "hip": 2071,
+      "index": 50629
+    },
+    {
+      "id": "hip37284",
+      "hip": 37284,
+      "index": 54210
+    },
+    {
+      "id": "hip102626",
+      "hip": 102626,
+      "index": 56138
+    },
+    {
+      "id": "hip87937",
+      "hip": 87937,
+      "index": 58391
+    },
+    {
+      "id": "hip110893",
+      "hip": 110893,
+      "index": 59497
+    },
+    {
+      "id": "hip2247",
+      "hip": 2247,
+      "index": 59963
+    },
+    {
+      "id": "hip88414",
+      "hip": 88414,
+      "index": 60109
+    },
+    {
+      "id": "hip91772",
+      "hip": 91772,
+      "index": 61777
+    },
+    {
+      "id": "hip104780",
+      "hip": 104780,
+      "index": 63232
+    },
+    {
+      "id": "hip117883",
+      "hip": 117883,
+      "index": 63419
+    },
+    {
+      "id": "hip36208",
+      "hip": 36208,
+      "index": 64141
+    },
+    {
+      "id": "hip15578",
+      "hip": 15578,
+      "index": 65363
+    },
+    {
+      "id": "hip52123",
+      "hip": 52123,
+      "index": 66057
+    },
+    {
+      "id": "hip69619",
+      "hip": 69619,
+      "index": 66396
+    },
+    {
+      "id": "hip96295",
+      "hip": 96295,
+      "index": 66568
+    },
+    {
+      "id": "hip78322",
+      "hip": 78322,
+      "index": 67455
+    },
+    {
+      "id": "hip80824",
+      "hip": 80824,
+      "index": 67701
+    },
+    {
+      "id": "hip35488",
+      "hip": 35488,
+      "index": 67780
+    },
+    {
+      "id": "hip47780",
+      "hip": 47780,
+      "index": 68985
+    },
+    {
+      "id": "hip12961",
+      "hip": 12961,
+      "index": 69237
+    },
+    {
+      "id": "hip92403",
+      "hip": 92403,
+      "index": 70360
+    }
+  ],
+  "namedBase": 3368,
+  "namedTelescopic": 68,
+  "namedUnconfirmed": 18,
+  "limitations": [
+    "This is an incomplete magnitude-limited XHIP sample, not a complete deep Gaia sky.",
+    "Unknown B-V sources use neutral display white, not an inferred measured spectrum.",
+    "Faint sources may need longer simulated exposure; collecting area and detector photometry remain approximate."
+  ]
+}

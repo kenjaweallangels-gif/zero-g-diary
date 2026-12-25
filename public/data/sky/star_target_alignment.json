@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/ofrohn/d3-celestial/blob/master/data/stars.8.json",
+  "sourceSha256": "e3ec6cde89bae0dde064d91c1edb9ec53c3c40d5c12fdf5d30f9a4de5dbc2143",
+  "renderSha256": "a69e7833b3bd64222e51b55025522286432a926406c9f2e169adec159d3e03c6",
+  "renderedStars": 41411,
+  "namedTargets": 3454,
+  "alignedByHip": 3368,
+  "coordinatesOnly": 86,
+  "limitations": "Catalogue-epoch positions; no per-star proper-motion/aberration propagation. Unrendered names retain preserved sky WIP coordinates."
+}

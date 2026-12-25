@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "id": "ascension-v1",
+  "name": "Остров Вознесения",
+  "createdAt": "2026-11-13T09:23:34.718083+03:00",
+  "gridSize": 385,
+  "tileZoom": 12,
+  "tileX": 1883,
+  "tileY": 2137,
+  "tileSpan": 3,
+  "heightFile": "height.f32",
+  "heightSha256": "a7a9c7b04c840ad19eb0030277950b7421279a456466e568e93d3592e8136880",
+  "encoding": "Float32 little-endian metres, north-to-south rows",
+  "heightRangeM": [
+    0.0,
+    848.0
+  ],
+  "longitudeDeg": [
+    -14.501953125,
+    -14.23828125
+  ],
+  "latitudeDeg": [
+    -8.059229627200187,
+    -7.7980785313553005
+  ],
+  "centreDeg": [
+    -7.95,
+    -14.35
+  ],
+  "nativeGridSpacingMApprox": 38,
+  "meshGridSpacingMApprox": 76,
+  "heightPolicy": "Orthometric MSL heights mapped to the existing R6371km spherical game datum; negative heights capped at nominal sea level. No WGS84 ellipsoid/geoid-conversion, tide, sub76m collision/landing or surveyed accuracy claim.",
+  "dayTile": "textures/earth/tiles/day/r19c33.webp",
+  "dayTileBoundsDeg": [
+    -15,
+    -10,
+    -10,
+    -5
+  ],
+  "dayResolutionMApprox": 500,
+  "sources": [
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1883/2137.png",
+      "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+      "x": 1883,
+      "y": 2137,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1884/2137.png",
+      "sha256": "f08a6341b708a8b59f689364d3017a499b05a1a129ecd40235e04fc5ce3f22b0",
+      "x": 1884,
+      "y": 2137,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1885/2137.png",
+      "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+      "x": 1885,
+      "y": 2137,
+      "z": 12,
+      "sources": "gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1883/2138.png",
+      "sha256": "33b71f8d15c21843786233d4eb9f2a324985c043b4eea0ae5ac482e15d99bb65",
+      "x": 1883,
+      "y": 2138,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1884/2138.png",
+      "sha256": "8279475e4f02e6be873da6e1ab0a7b96b11d7660c263180d904bc2c8ac5273a5",
+      "x": 1884,
+      "y": 2138,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1885/2138.png",
+      "sha256": "7ba041cb4e1a7814735e2f48c4baddf9b6908dc4383a7cf5867081aed8ce0791",
+      "x": 1885,
+      "y": 2138,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1883/2139.png",
+      "sha256": "4cbf6d0e74067d6da8940e2d0df1f9cd5c1b4f4400bce965a24862a60723dd61",
+      "x": 1883,
+      "y": 2139,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1884/2139.png",
+      "sha256": "bba07f9619a829df77977877d67604f8c5fcb6c9adec086cd3b7d1f0310e631a",
+      "x": 1884,
+      "y": 2139,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    },
+    {
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/1885/2139.png",
+      "sha256": "fbe4cea090a4d949c5a0c93562dccb75fb7f71724318604b9563e47fd1001805",
+      "x": 1885,
+      "y": 2139,
+      "z": 12,
+      "sources": "srtm/S08W015.tif, gmted/10S030W_20101117_gmted_mea075.tif"
+    }
+  ],
+  "attribution": [
+    "Terrain Tiles was accessed on2026-11-13 from https://registry.opendata.aws/terrain-tiles/",
+    "Mapzen/Tilezen Terrain Tiles; USGS/NASA SRTM and USGS GMTED2010, original source headers retained.",
+    "SRTM heights reference EGM96. Composite GMTED fallback is retained; no unsupported ellipsoidal accuracy.",
+    "Day image: existing NASA Blue Marble Next Generation October2004 500m tile; see public/textures/CREDITS.md."
+  ],
+  "references": [
+    "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "https://github.com/tilezen/joerd/blob/master/docs/formats.md",
+    "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm"
+  ]
+}

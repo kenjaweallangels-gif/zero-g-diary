@@ -1,0 +1,48 @@
+name: Release Public Alpha (Windows x64)
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Public alpha version tag (e.g. 0.3.0-alpha.1)"
+        required: true
+        default: "0.3.0-alpha.1"
+      ue_engine_root:
+        description: "Path to licensed UE 5.8.3 Windows installation on the runner"
+        required: false
+        default: 'C:\Program Files\Epic Games\UE_5.8'
+      config:
+        description: "UE5 build configuration"
+        required: true
+        type: choice
+        default: "Shipping"
+        options:
+          - Shipping
+          - Development
+
+jobs:
+  build-windows:
+    runs-on: [self-hosted, windows, ue5-8]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package Win64 build and NSIS installer
+        shell: pwsh
+        run: |
+          $out = Join-Path "${{ runner.temp }}" "zgd-win64-${{ inputs.version }}"
+          & "${{ github.workspace }}/ue5/tools/package-windows.ps1" `
+            -Version "${{ inputs.version }}" `
+            -EngineRoot "${{ inputs.ue_engine_root }}" `
+            -Config "${{ inputs.config }}" `
+            -OutputDir "$out"
+          echo "ALPHA_OUT=$out" >> $env:GITHUB_ENV
+
+      - name: Upload Win64 public alpha artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ZeroGDiary-${{ inputs.version }}-win64
+          path: |
+            ${{ env.ALPHA_OUT }}/ZeroGDiary-${{ inputs.version }}-win64-setup.exe
+            ${{ env.ALPHA_OUT }}/ZeroGDiary-${{ inputs.version }}-win64-portable.zip
+            ${{ env.ALPHA_OUT }}/SHA256SUMS.txt

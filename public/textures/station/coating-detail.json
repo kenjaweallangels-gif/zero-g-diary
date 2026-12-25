@@ -1,0 +1,11 @@
+{
+  "generator": "tools/bake_observatory_coating.py",
+  "licence": "project ISC",
+  "file": "micro_coating.png",
+  "size": 1024,
+  "tileMeters": 0.16,
+  "rmsReliefMeters": 1.2e-05,
+  "packing": "normalXY/roughness/AO",
+  "normalConvention": "OpenGL +Y, PNG rows down, Texture.flipY=true",
+  "rgbaMipBytes": 5592405
+}

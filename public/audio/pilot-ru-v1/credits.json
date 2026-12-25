@@ -1,0 +1,100 @@
+{
+  "scope": "Local synthesized draft voices, not actor casting or naturalness acceptance. Engine and models are not distributed in the game.",
+  "engine": "piper-tts1.8.0, ONNXRuntime CPUExecutionProvider",
+  "seedBase": 430,
+  "modelSha256": {
+    "denis": "15fab56e11a097858ee115545d0f697fc2a316c41a291a5362349fb870411b0a",
+    "dmitri": "f073356ebc4bd0f80c5af58df2953a5988bd5bdab1eb38635ce960b071fbefcb"
+  },
+  "configSha256": {
+    "denis": "831c860dac0b5073eaa81610a0a638ec23d90a6cf8e5f871b4485c2cec3767c8",
+    "dmitri": "667ef3117bc642c2892dff7690d8bdc8ca4228aeaa783b2dc1416df632855e0d"
+  },
+  "modelCards": {
+    "denis": "https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/denis/medium/MODEL_CARD",
+    "dmitri": "https://huggingface.co/rhasspy/piper-voices/blob/main/ru/ru_RU/dmitri/medium/MODEL_CARD"
+  },
+  "datasetLicense": "CC0 per model cards checked2026-11-07; production distribution review retained.",
+  "clips": {
+    "opening": {
+      "file": "audio/pilot-ru-v1/opening.wav",
+      "text": "Аврора, начинаю расстыковку.",
+      "voice": "denis",
+      "seconds": 2.0085260770975055,
+      "bytes": 88620,
+      "sha256": "e5d47b98faffd8d4c9152776e10fde420648786053580bd1102918e0f6804bc5"
+    },
+    "opening-ack": {
+      "file": "audio/pilot-ru-v1/opening-ack.wav",
+      "text": "Принято. Доложите об отделении.",
+      "voice": "dmitri",
+      "seconds": 2.1710657596371883,
+      "bytes": 95788,
+      "sha256": "5c812fd22e152fd598c4e17b3e3aaf730005969f4dabbf820dbe125802f16b2d"
+    },
+    "cancel": {
+      "file": "audio/pilot-ru-v1/cancel.wav",
+      "text": "Отменяю расстыковку. Закрываю замки.",
+      "voice": "denis",
+      "seconds": 2.9373242630385485,
+      "bytes": 129580,
+      "sha256": "676983a9eed2a74510e810b4743c80b701dfcc256d7ff73fcacc6c37e1f3cb5d"
+    },
+    "cancel-ack": {
+      "file": "audio/pilot-ru-v1/cancel-ack.wav",
+      "text": "Принято. Жду подтверждения фиксации.",
+      "voice": "dmitri",
+      "seconds": 2.3103854875283445,
+      "bytes": 101932,
+      "sha256": "edea36399f739204619b48790f06ae7fe72f5c097561e45a3efe011e9dbb2f6a"
+    },
+    "released": {
+      "file": "audio/pilot-ru-v1/released.wav",
+      "text": "Корабль отделён.",
+      "voice": "denis",
+      "seconds": 1.195827664399093,
+      "bytes": 52780,
+      "sha256": "9e572360037245662a53f3d56a8b5de88df2bdb30963686401519b9805f623be"
+    },
+    "released-ack": {
+      "file": "audio/pilot-ru-v1/released-ack.wav",
+      "text": "Принято. Следите за скоростью отхода.",
+      "voice": "dmitri",
+      "seconds": 2.3219954648526078,
+      "bytes": 102444,
+      "sha256": "e8ebc996ec28daaef4a018db64b87aca98e64f9c0b53f9bbf6d2610ab06903e4"
+    },
+    "closed": {
+      "file": "audio/pilot-ru-v1/closed.wav",
+      "text": "Замки закрыты. Остаюсь у станции.",
+      "voice": "denis",
+      "seconds": 2.8908843537414968,
+      "bytes": 127532,
+      "sha256": "7732974b3b1c5dd0732b2b983f78f12d94a69fb347d5af4df46e76c307975cdd"
+    },
+    "closed-ack": {
+      "file": "audio/pilot-ru-v1/closed-ack.wav",
+      "text": "Принято. Выход отменён.",
+      "voice": "dmitri",
+      "seconds": 1.5905668934240362,
+      "bytes": 70188,
+      "sha256": "f0a5f0571d2f95e1172e4ecfdb03590843f4d550f1dd720cc01e51dfaad0e2ad"
+    },
+    "docked": {
+      "file": "audio/pilot-ru-v1/docked.wav",
+      "text": "Стыковка завершена. Замки закрыты.",
+      "voice": "denis",
+      "seconds": 2.7399546485260773,
+      "bytes": 120876,
+      "sha256": "d4fd8f8bc527cdf531dc05b07e975e6bbc61ebf8270bf8c925f5bdd5d61f315e"
+    },
+    "docked-ack": {
+      "file": "audio/pilot-ru-v1/docked-ack.wav",
+      "text": "Принято. Вы у станции.",
+      "voice": "dmitri",
+      "seconds": 1.6137868480725623,
+      "bytes": 71212,
+      "sha256": "bd637fc4563773c513f099eafa36cdeb3a938d5933c80fe29474746c466202e8"
+    }
+  }
+}

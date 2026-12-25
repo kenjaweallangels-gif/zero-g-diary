@@ -1,0 +1,897 @@
+{
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-1/",
+      "file": "caldwell-1.html",
+      "sha256": "b242ec55ee315ac88f77e8105f79752549d8b46978eb16df83627819068a04b7"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-100/",
+      "file": "caldwell-100.html",
+      "sha256": "84ca28c71a99347ef7b2564ea6df1d69f6aac510be746399e3781cc627cfa73b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-101/",
+      "file": "caldwell-101.html",
+      "sha256": "165adeff62bac3bdf0c1528863e35bc228ab46ae4dd5d6cdb228f30ac14c4d26"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-103/",
+      "file": "caldwell-103.html",
+      "sha256": "c0bbaaf63eb5fd668a18b744943b22ee76870ba62c0a9e5243a16c012aa87ab3"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-104/",
+      "file": "caldwell-104.html",
+      "sha256": "df97c065ef0705322f2ed38291f89fe6df4589672c5a3e01c4286f425bdd563d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-105/",
+      "file": "caldwell-105.html",
+      "sha256": "2eaa85c1f8393871ab7511a37275675275d3233f0ea5a9380e76ac5c8e437a13"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-106/",
+      "file": "caldwell-106.html",
+      "sha256": "9a055fc6d331e207f94d7281e81d47cf76b586b870367efdbf32a3ee97ad77dc"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-107/",
+      "file": "caldwell-107.html",
+      "sha256": "0a783a52e8f1663cf408130fc308140143dd68ea9c1736772d4aa799997dc050"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-108/",
+      "file": "caldwell-108.html",
+      "sha256": "9b76d2b7f0b72903fbfe7a1fc06bedf44013db52729125b682c1039c5c3c97fa"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-109/",
+      "file": "caldwell-109.html",
+      "sha256": "061c1733c4ff7645ac995e68abf87d1f8ba625482324a3384376e61b2ba211e4"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-11/",
+      "file": "caldwell-11.html",
+      "sha256": "67a83cc05a8e69defb6f05f25107ccb41230347395c1ff981087958374be3245"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-12/",
+      "file": "caldwell-12.html",
+      "sha256": "4018ed5f9817946dd25e8b3ceaca9548d667a2bb1a301cdd97603c3fd8e2019a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/",
+      "file": "caldwell-14.html",
+      "sha256": "447b6909609e4b77b69a3840da549edbf1f7c8de738a4be5d5573e5fb754a2fa"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-15/",
+      "file": "caldwell-15.html",
+      "sha256": "1167bc934768f106fffc6fc5a6a7da9f019361f8c8268b1f9c63e909dcb9ed68"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-17/",
+      "file": "caldwell-17.html",
+      "sha256": "65ae09208c4d0311ba2b0f81c106bd6913b4361c7191363b0ac9e14cd666481a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-18/",
+      "file": "caldwell-18.html",
+      "sha256": "f6a0b0a9748fdb568a40b678e7ba78d37cbaf7cc45de2da94cf3b87d08b0e6ef"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-2/",
+      "file": "caldwell-2.html",
+      "sha256": "90377a04a43bf348437d6c5891ec17600bd01a38dd43e84f85e8fba3d712a416"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-20/",
+      "file": "caldwell-20.html",
+      "sha256": "76d39c9447e87712e66c86d5fe4bf394bd2015c63061c6fcd524f5cce733a14b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-21/",
+      "file": "caldwell-21.html",
+      "sha256": "118b3c0aa1fba2ebd5b0758250ff5c219da146727ca3e13c9e62dd4112fac46d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-22/",
+      "file": "caldwell-22.html",
+      "sha256": "2ff563d101f190d02d207c7f8370002e9a8fffc0ca7fb0bb80ca2e7dce12e573"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-23/",
+      "file": "caldwell-23.html",
+      "sha256": "87f6fc3d428981fa5c495d4c9b42bdf99a8eef189839185ee3193e28edcf8efa"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-24/",
+      "file": "caldwell-24.html",
+      "sha256": "5707b7fdb80936f8c9cf48159ddd8161705af990c8b0361477c6ac7afd54fa7e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-25/",
+      "file": "caldwell-25.html",
+      "sha256": "c77ad29d8a8d95bc70290c18965ab13889d1ee4a9a52a507a02427b8c15578ea"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-26/",
+      "file": "caldwell-26.html",
+      "sha256": "e10cbda7085809742f795482662768858f696592d03171a5e338138dbdc43c51"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-27/",
+      "file": "caldwell-27.html",
+      "sha256": "840d03d671897740b13061c191d9e4687d9a3c5f5ad5520d7ed4d030366e7b76"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-29/",
+      "file": "caldwell-29.html",
+      "sha256": "4ead41fc7aa9887f722b1ac3941b8d068daadc0890e39ca89913d977bf41fa7c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-3/",
+      "file": "caldwell-3.html",
+      "sha256": "8532f1c982a72a10c7e7401ba3c1ff7d6d10195b76b33a67b559ddac83985965"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-30/",
+      "file": "caldwell-30.html",
+      "sha256": "f2523d256a2fbc2b01004d923729a163dc3c001ff3a580a2f098603954652587"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-32/",
+      "file": "caldwell-32.html",
+      "sha256": "1d82bb471399d6d558202badb51ed7cf69b4d9ac08776464c2f4d7745873232c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-33/",
+      "file": "caldwell-33.html",
+      "sha256": "e58c37b7ae54cbf76a717a8e0847ef0aca6a190620a56052d9e17c94b32abdf4"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/",
+      "file": "caldwell-34.html",
+      "sha256": "7d324073ca29201ab6efc54dc5d606afff808adcf4ea9046eff3e76e5df73722"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-35/",
+      "file": "caldwell-35.html",
+      "sha256": "26ad7c80ce50e918243d2eca9cd96c7068bcf0abbb9d86cfb6d30e1ebfd0904e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-36/",
+      "file": "caldwell-36.html",
+      "sha256": "db5c8148db70aba0f8cc5fd73279bbe6d7e444a9ef902cfc869c2a14545aeb4c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-38/",
+      "file": "caldwell-38.html",
+      "sha256": "1033c30e2b445a4b03a6d5e59491adc535d60bdac4d63c87a56e062ceab63d03"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-39/",
+      "file": "caldwell-39.html",
+      "sha256": "2f399bd7d512e87e43c493d44a8f2b12eb66673e03347a68e90ffaa296ad8219"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-4/",
+      "file": "caldwell-4.html",
+      "sha256": "0268e5d3cfb0c30e56c5de8a3408ba15478585fa53c1d4e4e59a4cb65d6d3c19"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-40/",
+      "file": "caldwell-40.html",
+      "sha256": "1e52b235df9b4c6252d0caf1267da98dce189cf56d0d740a839a0b0d16502443"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-42/",
+      "file": "caldwell-42.html",
+      "sha256": "3eadc4e12afa4eafdd5aacd02d5ba4c63f94a3cdd0283da98b73c42040dd2c47"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-43/",
+      "file": "caldwell-43.html",
+      "sha256": "0a0d7d51a42365f4bff49dff4b5086ad85190e51e0e2646d4134a0dd4f79014e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-44/",
+      "file": "caldwell-44.html",
+      "sha256": "63d38d9c6684e3314f417b94591cdb8dbf5f2115b7330e8aaadcb959948987a6"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-45/",
+      "file": "caldwell-45.html",
+      "sha256": "b331670dc66d630bda7154b378e596a1a06f0932b4611b00195f2a032565e241"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-46/",
+      "file": "caldwell-46.html",
+      "sha256": "ca3ebf9b095ed1876b2059cfb2714b3ebb1ce0e298747bb381d32d77ebb5d542"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-47/",
+      "file": "caldwell-47.html",
+      "sha256": "6feb6dde8bd0b349819ec6185902cb2ce6fe2c06f161c86766eb830f060034fd"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-48/",
+      "file": "caldwell-48.html",
+      "sha256": "0846ab3a051464c6414526b5cb719bdf40dfeb42546542dda50599d766488102"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-5/",
+      "file": "caldwell-5.html",
+      "sha256": "3693d3a2437ea1e4057ee383c4ceb8b4ee5ea2fe42a02303011e8ce9ed8ca232"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-51/",
+      "file": "caldwell-51.html",
+      "sha256": "b6ac6783c18c40700b780fbc4ac78a608f08fa5b1969c7e3f612d659d14520c4"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-52/",
+      "file": "caldwell-52.html",
+      "sha256": "b01986cc94aaddc6bcb56b4ac296f8bada357c9410d0c678d002438a2a8f0217"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-53/",
+      "file": "caldwell-53.html",
+      "sha256": "7d44b1ca87f51e4b5682a1fef7b52d9e1eac54f95a5bdd6ce84edb632723da4e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-55/",
+      "file": "caldwell-55.html",
+      "sha256": "6454530596736dc5b52e5ed3554eedbd738acda2f9c9cb066891a98e13bb7e1f"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-56/",
+      "file": "caldwell-56.html",
+      "sha256": "64a82bc58ac5935596ff9a6d6a2e8b77d6c6da607def0021028d874ec6060ab9"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-57/",
+      "file": "caldwell-57.html",
+      "sha256": "de78e771450b51b1c5601aed192c6f882109404cfb6c7141297b2a0f0cbd629c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-58/",
+      "file": "caldwell-58.html",
+      "sha256": "ebdf924eaa4a79e9b4dec95466d98cb5ff658a9f7484958b3b92d2f330166682"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-59/",
+      "file": "caldwell-59.html",
+      "sha256": "ee2bdfdd74ec7addf3fdeac905c52f4a320b00ebfbe3066fe522a7e9af7086a4"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-6/",
+      "file": "caldwell-6.html",
+      "sha256": "a219fc4a9d77ca8af89f28cd27aee6e9e4748fb56a458a428013cbbb150fef0a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-62/",
+      "file": "caldwell-62.html",
+      "sha256": "a401b7f312b523b2c3bf59c4e2c31a2103cd4783ba9239de7ff40831edf3dcf8"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/",
+      "file": "caldwell-63.html",
+      "sha256": "ec49bab717eaf8d67277ee094942bb05cd6dad2f75600d36b1853173a700d0e5"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-65/",
+      "file": "caldwell-65.html",
+      "sha256": "58ee993fc6f6b3172ea5b2f80f071ed209c06de070b470538b240a4694717c52"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-66/",
+      "file": "caldwell-66.html",
+      "sha256": "750851067ca15ecdc035402931b19fe60538746c1e4dff372090e9c4d5334283"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-67/",
+      "file": "caldwell-67.html",
+      "sha256": "a5938ba63e63233c63cf30d8178f55f19e32fb35efd9ec96f6ce32fcf2498099"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-68/",
+      "file": "caldwell-68.html",
+      "sha256": "08449530b261e197e1a3ce6d1d2e8cac5a270e0eff73ccb4d26eb31713bf02b6"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-69/",
+      "file": "caldwell-69.html",
+      "sha256": "0e640442ceca8617dd366b06fd6e0eb35a6ea92a1c65c0e8fc9850f512728ab3"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-7/",
+      "file": "caldwell-7.html",
+      "sha256": "4a6410aae5beae9f5c8edda24c13be76ffa130e1da584bc8aedd899c0f41eb80"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-70/",
+      "file": "caldwell-70.html",
+      "sha256": "790c80d5c2fa4b85fbb8e61b2ab530190db670542c5caee71f4d90de7598c807"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-71/",
+      "file": "caldwell-71.html",
+      "sha256": "a27fb5ddfb13fb0b7ccee1a2ccb2ea391e0b94c96b6dca6d6d0c7eff3852866d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-72/",
+      "file": "caldwell-72.html",
+      "sha256": "4b7b6267c96d6965c6c1ba456d141fa30acd4f1d5613c56cbeb1b8813904d852"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-73/",
+      "file": "caldwell-73.html",
+      "sha256": "c5f46bc6777ae9df1a94a21751556dafd0ab39b5276bc7472be31df4beff4e18"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-74/",
+      "file": "caldwell-74.html",
+      "sha256": "25fbc1e8385c35721faacc4c61a9153d8dfe526a2238571f0c150d295e5cd2d8"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-76/",
+      "file": "caldwell-76.html",
+      "sha256": "caa45a703b56c4ebca5f7d4cd90be430f896ab5963c0828a9000237280784bdb"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-77/",
+      "file": "caldwell-77.html",
+      "sha256": "5bac14b785157254916e05aba7512409fc77276f14bfee42741fe1eda6d4eaac"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-78/",
+      "file": "caldwell-78.html",
+      "sha256": "06c3ba926bd8da1ea4136bbd0245e2f00e3b1d28b7063fbf51bcfa5a304df8bd"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-79/",
+      "file": "caldwell-79.html",
+      "sha256": "fd6f13d0958ccca7c1aed08358c6a7630383cdd0f698a86dd96b9cf316bc2014"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/",
+      "file": "caldwell-80.html",
+      "sha256": "bbfdb251760bd68d3b1df2c4143bd617b633751f9af514813280c797e5a328de"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-81/",
+      "file": "caldwell-81.html",
+      "sha256": "2d3431dca53c721930970ad158945da95d07bc9a517bc1ec1770b9cee9d4bf0d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-82/",
+      "file": "caldwell-82.html",
+      "sha256": "ba69c80fbf6235962fdc3b9dece45018d2658125a890677e93303aa4e6c84207"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-83/",
+      "file": "caldwell-83.html",
+      "sha256": "9cffc7f48a61545a3b96bcbfdc7f0170eb8dbae2178f1c4ba234cb0a9416a073"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-84/",
+      "file": "caldwell-84.html",
+      "sha256": "501e1516c4ab5c2cea831f510a2f8b83915a69d3b653bee553c781d44eb3f6e2"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-86/",
+      "file": "caldwell-86.html",
+      "sha256": "76ff33150efa97d8d58a979767082f18257e7a2a54e9a9cd1f7dd0cd7b1dc479"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-87/",
+      "file": "caldwell-87.html",
+      "sha256": "00c10c80527652a269139253867ccf8725f358846640ae69a99a7db4bf1b91f7"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-89/",
+      "file": "caldwell-89.html",
+      "sha256": "1a8beb17a9145c017727d070e865c610d08ca50c43234b401e21d7485a9046cb"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-9/",
+      "file": "caldwell-9.html",
+      "sha256": "9cd8be8792c5cc98490bf9fcd75330a935f73777145a973468bcaa45bdc396de"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-90/",
+      "file": "caldwell-90.html",
+      "sha256": "e79866c9abf7dcae23f78980f3feb572d15c87c87c20dba4486ff91f9fa48ef0"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-92/",
+      "file": "caldwell-92.html",
+      "sha256": "8d11650f99a5de9cf70e492fd5c50b026730e9551a77a1cef6e8fc65d49b0e45"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-93/",
+      "file": "caldwell-93.html",
+      "sha256": "a7439e8ff2d38b8cb9b52349b134c19d75e5778f63cf63bb96b2c8a4e90b49e4"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-94/",
+      "file": "caldwell-94.html",
+      "sha256": "469aae5580e1796e0086e25d913a7d33c7d49f89faeb62fa97dd4ddef0048164"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-96/",
+      "file": "caldwell-96.html",
+      "sha256": "89fd8d361e0ca376fc51a091761aa1e933b96b155e8934b67fd2d82be4dd97d2"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-99/",
+      "file": "caldwell-99.html",
+      "sha256": "d42b38aca1fd9c3cc3d429f696dadd932b8bd4b89afa3c04c0c9ffba326f8417"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/",
+      "file": "messier-1.html",
+      "sha256": "3e2ba538a6d264109045edaf637bed05d722818f913c76fafa4f192fa55d23dc"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-10/",
+      "file": "messier-10.html",
+      "sha256": "093ac09d0ec047dfa091a6ce870a008bf25a038575b7e5f3291656ceb601abc7"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-100/",
+      "file": "messier-100.html",
+      "sha256": "868df987ce09a193d39f785de0ef5c921a3d96b9a789993787461995bac1347e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/",
+      "file": "messier-101.html",
+      "sha256": "ff402bf081e27744f4b80548fae76adb18db37f60f2670dd2f89f48bb7f4afd2"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-102/",
+      "file": "messier-102.html",
+      "sha256": "9a0df8db556bd92dc54aac6a2a2f0fb42b4560bb0a70f0b35782c32477f2dd27"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/",
+      "file": "messier-104.html",
+      "sha256": "94a4c2ec0037c4d0f7aaf457bc0f4f39c05c074d7cdc4b59f1027c7c15a861c5"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-105/",
+      "file": "messier-105.html",
+      "sha256": "f9ef7256b60982e915500d7afca15cf149ee09a4504e8f40b5ec25d8e1c4af59"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-106/",
+      "file": "messier-106.html",
+      "sha256": "7281b04e997f8b1d82f21c92e6177e5e01def544e934dceda84dccc384f59573"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-107/",
+      "file": "messier-107.html",
+      "sha256": "5620dd9bc5bec873545224f16484891f4e7db955ba9cc4ac3a3d47d52fdbaa23"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-108/",
+      "file": "messier-108.html",
+      "sha256": "c303388acbc42443bcb96756f420232f3ffd0a7b9d92f37ae5dc5f815e6845cc"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-109/",
+      "file": "messier-109.html",
+      "sha256": "cfa990104390bcc7d8dfe2661329ae1a1b713926b707292df14b3a48a9fbad73"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-11/",
+      "file": "messier-11.html",
+      "sha256": "ac00ca80340efcc942cfead5329fa67d1cbb488c39b568b867bb5da25e95b943"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/",
+      "file": "messier-110.html",
+      "sha256": "909dc972758acf9d599dea0beeb9c6f39cb0091c78f8b36d81f978574f9158f1"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-12/",
+      "file": "messier-12.html",
+      "sha256": "a1090de7e778561228cfb8440d06acbc5a0c6b92f0337400cff77c07a4ee74fb"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/",
+      "file": "messier-13.html",
+      "sha256": "984c7c65025eef3993d6c39329c08de5d45f39e155ba23c04afe3a58316fbe83"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-14/",
+      "file": "messier-14.html",
+      "sha256": "07566816880decf7d5f9db1fce2f6dca6c690b90fa7e4c82383c0edd8ca3c865"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-15/",
+      "file": "messier-15.html",
+      "sha256": "8a9d42813ad090b1ba21a405bfe93834bd32f56f9f3ed736f1fd7b0f8ad265ff"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/",
+      "file": "messier-16.html",
+      "sha256": "1400c3b154756f3fd1cfa3ee6edad9568d7f5ee0b8a9da4f202f7e1ca3750010"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-17/",
+      "file": "messier-17.html",
+      "sha256": "6cc2563a0e73602b4778afdbbb6f213b39bf0d325bc50622d1887218fefdc617"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-19/",
+      "file": "messier-19.html",
+      "sha256": "a4a2f9b4cf1c752ab83aba816764ddf78dded4f8d561f44ed689498560382057"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-2/",
+      "file": "messier-2.html",
+      "sha256": "8e11ba4520f155fc1eeb3f271a839419be6fe572eea5fb0558b2b4a9b8ffc3ae"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/",
+      "file": "messier-20.html",
+      "sha256": "b88bc83ae39f0c1b2440b68de3ae0629ece1a4c1ea5055ddb1b9b5f37d6b7332"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-22/",
+      "file": "messier-22.html",
+      "sha256": "dd18400a86940cb69f8bb73420c6d3d004c48b519397eaae323caeb8e1df2bb7"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-24/",
+      "file": "messier-24.html",
+      "sha256": "710f7c29b102b1f41e5e2475a3075b4fe71511758e13b00423709995a5317f57"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/",
+      "file": "messier-27.html",
+      "sha256": "c4114d6291219a436e976f6701930b224d4948f1bde2de4352651271b54a28c9"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-28/",
+      "file": "messier-28.html",
+      "sha256": "523852bd699dd8bb91eac5ba6920b8eb2b390230591bad650de53ddab88dd35a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-3/",
+      "file": "messier-3.html",
+      "sha256": "cd89a3e6b1ffb50aede907077c050b34169072122e1c330b830c63386c5a6b74"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-30/",
+      "file": "messier-30.html",
+      "sha256": "7b446e5790ea9e3075a5cf6425b723413dd9f1c10277d35a8d439d50e0e2f9e0"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/",
+      "file": "messier-31.html",
+      "sha256": "300e036d08b398b94e8492b8bbb15218ac5d6e1563f9a9b69261d013612389e8"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-32/",
+      "file": "messier-32.html",
+      "sha256": "d6ca21093d59162d0bf965891d7ec4984cc2d4328537fc736d88754f2aa2e670"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/",
+      "file": "messier-33.html",
+      "sha256": "22368c7d2df01df2c704690fd98fcaed5455583de5a4bd2dbc35749385a08262"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-35/",
+      "file": "messier-35.html",
+      "sha256": "115ba4c4f27494ed522342bbff4cf40cc10bc51bcb91cc46c9f3b47935e4bda0"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-4/",
+      "file": "messier-4.html",
+      "sha256": "c6a57f8b3dadaf43ccd17014dae65d315c14370ac8e89d2a41a16e9e8acc816b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/",
+      "file": "messier-42.html",
+      "sha256": "dc8f02201624f331059bba720ae41f679d22d12ba558fc92ea46e8010459858e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-43/",
+      "file": "messier-43.html",
+      "sha256": "15c59089e60a56c3467cbbce87a5996b507b5afd331e22728f775f9c056b25e6"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-44/",
+      "file": "messier-44.html",
+      "sha256": "3e348ba6d0344ac5f4af889fdb3bc37294a35261a99fe3e944f565ebe101ddaf"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/",
+      "file": "messier-45.html",
+      "sha256": "0f68e84a3c852b337260a5f788821e42fb18e3dc87f1bbf3eab25f3fc6da6b20"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-46/",
+      "file": "messier-46.html",
+      "sha256": "67171a5f966d615a2b50372248118f33dae98fa89f559176ee979422a4884f1e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-48/",
+      "file": "messier-48.html",
+      "sha256": "141c73977913b0cf694ac2323cda2b575549eaf4cb98474e2787db3a5b20e048"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-49/",
+      "file": "messier-49.html",
+      "sha256": "aaba5ac9d73a05c23a33af99f6d00b5849dab3af135f3951d051505428ca6567"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-5/",
+      "file": "messier-5.html",
+      "sha256": "349d09d5930a9050c91653b6fe9ece8810af66abd9cd5f53a1224811e6feff77"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/",
+      "file": "messier-51.html",
+      "sha256": "09baaf346538d5526aa9062593abe1ce5fed54797700eaaf62cb9d38fcb42654"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-53/",
+      "file": "messier-53.html",
+      "sha256": "6a7d0641eb73c79f1e9f64de29900da002eb68ab176df0fced64d5370b0df5ae"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-54/",
+      "file": "messier-54.html",
+      "sha256": "def5a0f5e22dee8ef879ca335820709bde357e84d933fbbca224b3a2e59ff68b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-55/",
+      "file": "messier-55.html",
+      "sha256": "3d3e98390836408626ef5082fa2346441cb5e9a639054bb11e7e6add344269b0"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-56/",
+      "file": "messier-56.html",
+      "sha256": "e74d224a385e9418e0c165bf148ad8511d1ca4c8f9950b3960f23817985e4b75"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/",
+      "file": "messier-57.html",
+      "sha256": "d8a88a7dc266255ec592c16c75dac717a8613a2fc64fb13160e0bb88b125ecac"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-58/",
+      "file": "messier-58.html",
+      "sha256": "a4bbea053ee2d22102e73e861330ac36fba9bd6fdec1bace448dda866b7bc267"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-59/",
+      "file": "messier-59.html",
+      "sha256": "2e4bc62ebe545fb4bb49ac3454000f967601587cb6fe931f0fd9efdc0d3c163e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-60/",
+      "file": "messier-60.html",
+      "sha256": "ec984204e24c0afaba3475b20533f6b1c9528cac25344a793a26ecf7534030de"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-61/",
+      "file": "messier-61.html",
+      "sha256": "fb43227b8159d5554256357141e88f84bf306803da45d8673bd45178ba1dcf9a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-62/",
+      "file": "messier-62.html",
+      "sha256": "db59d07c0023410c4f95295f245f0b73c8369a49f6dab32a17166ad5dcf4b31a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-63/",
+      "file": "messier-63.html",
+      "sha256": "310e2368089aef76d7e8aebeafd58f774830f6a0b1037ea006d45bb54682de41"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/",
+      "file": "messier-64.html",
+      "sha256": "5ac60a67b40ab72c172a38b2f55cf72142082f2e0a4e73b251ad563a99bbdabc"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-65/",
+      "file": "messier-65.html",
+      "sha256": "934c660911df3281bc1a49950eebfdef9cce456ea42beae57a39e043739cdc02"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-66/",
+      "file": "messier-66.html",
+      "sha256": "ce2a820a2d756b7c798ce3c914c0f5bfec7e227bc0e4f1b119219f5f05cb6848"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-67/",
+      "file": "messier-67.html",
+      "sha256": "51f6aa528844d5eb9a55957138367e85f6458a98df08ef1c09fd8c13f3e8aa94"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-68/",
+      "file": "messier-68.html",
+      "sha256": "f4664cc2c9774ef6d2cf49dc4515c80e84ea597ed51767452bf582219160f4e9"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-69/",
+      "file": "messier-69.html",
+      "sha256": "02276d8136e27e0a0ecb7e471c26b33b77f5d225c5b0a25203e71f509b258d73"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-7/",
+      "file": "messier-7.html",
+      "sha256": "f327c6adf0547adf1655e59ea724bca7224fb22edc634edaaf1e13f7d4e0c0f7"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-70/",
+      "file": "messier-70.html",
+      "sha256": "a323a4236dfa362f06bee755cbedf6426b25b47444f2d15d4c0f1b0b2f73be90"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-71/",
+      "file": "messier-71.html",
+      "sha256": "54ace3177b36904f66a52b2fb550103ad45fe0698ba1dcac24d8863cee350b13"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-72/",
+      "file": "messier-72.html",
+      "sha256": "452b5dab6168ecdf5fc229faddfe174bd6edf69bc8a838c07a4684db8a8d899d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/",
+      "file": "messier-74.html",
+      "sha256": "6a80cf0f5e5f4f4342a1cd7f0791426f9f4ea2a49721f0776b1368a4aa7f999d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-75/",
+      "file": "messier-75.html",
+      "sha256": "559a79f8ca610f26051390aea65cb77cd0fc60881eef6608510e144c527cfe2b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-76/",
+      "file": "messier-76.html",
+      "sha256": "bd33bbb5091a00a1c6f07b3d9549e737dba04249055c3eb37a27df831f6eeffe"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-77/",
+      "file": "messier-77.html",
+      "sha256": "240b89ff90e778406ea067d552a350227202a353a989fdf0f73584767b6eb252"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-78/",
+      "file": "messier-78.html",
+      "sha256": "523a46a729be1d40d5c7ab6512d33b2aa7497caa027eba527938f30673e78f7e"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-79/",
+      "file": "messier-79.html",
+      "sha256": "c82e8b46715eac5f5ba476e898c0a98dda47082e68876067ef8d1299f6a10c86"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/",
+      "file": "messier-8.html",
+      "sha256": "47cb677235ca71a9b58e4e8618af4f2c70dccd24316aea8a0a7287b1a99e898c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/",
+      "file": "messier-80.html",
+      "sha256": "a9811179f167fb510b7b3075d17a336f965ed00388dd108c273266f82b085d3f"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/",
+      "file": "messier-81.html",
+      "sha256": "c1b236f5b2c0e228342ee9e29226d836693f5904c3298e88c268bb52bdb7d92b"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/",
+      "file": "messier-82.html",
+      "sha256": "a28950a012761d1af026373a0d1125c7bcb7be20b214d586a4aabab274ce62ed"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-83/",
+      "file": "messier-83.html",
+      "sha256": "7850fec3b574bca02a6d68f01437438f76b0f86ac8e472a70e3fe35d7e4d7a56"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-84/",
+      "file": "messier-84.html",
+      "sha256": "a0179d4ca7096fab872813966e751807a799918bd1c405b3d61de8312bdb244a"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-85/",
+      "file": "messier-85.html",
+      "sha256": "643085c81aa667a0fbbc7c2f4a0151d182401eaa183b5679657f7b40d09dc03c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-86/",
+      "file": "messier-86.html",
+      "sha256": "1e180facbb36891d7313db4815688dfd45ccae3206598a1ec1c1c2c57ac60eec"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/",
+      "file": "messier-87.html",
+      "sha256": "fa971d0b3ec48c03b8d5ec1f0aed3a3b7ba90fb401ecaa36b74e96284eaa75a0"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-88/",
+      "file": "messier-88.html",
+      "sha256": "fe7a4757f8654c6eb4f084fb80720cbe8d51a9e3fe15f08623f4e5a8155653d1"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-89/",
+      "file": "messier-89.html",
+      "sha256": "7d3694913f002948e85a233c7f3e51a6fefcdee631672e98e9772eccb65a0fb5"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-9/",
+      "file": "messier-9.html",
+      "sha256": "d1547ee1b0967514e62a6eea829e5ba04dd8fced074bc0efc592b0b1c887fa0d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-90/",
+      "file": "messier-90.html",
+      "sha256": "0cd29781b6fdf0096f91e77f39416e72d29c14529ca2fc5faedc0b9433ef6bb2"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-91/",
+      "file": "messier-91.html",
+      "sha256": "1e6b392e03e175dc69a008e661ecdf1e9194787273ab459773366db64eaf9195"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-92/",
+      "file": "messier-92.html",
+      "sha256": "a9881a667f1f9da32b601f671d58ba5e0c7e49bc69801b3173d7a85cf7c0fdbf"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-94/",
+      "file": "messier-94.html",
+      "sha256": "781581a5ca189c1e92e09d4df8ac569d6a10b06a4b4834eaf6417983f895cf6d"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-95/",
+      "file": "messier-95.html",
+      "sha256": "3a67ab57dfdb811b3ff201caf180c63b0c8cc094cb13a5b904fc05742ee51e45"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-96/",
+      "file": "messier-96.html",
+      "sha256": "77dab496477d31cb0ccee76e25303f09991ea88de292dc461a9ea778dab9434c"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-98/",
+      "file": "messier-98.html",
+      "sha256": "4720f3b6608d81bd981f904c9b0481be6015d0eaec3b9b63b2fdbee01af83ddb"
+    },
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-99/",
+      "file": "messier-99.html",
+      "sha256": "a7d7398ab75e682021a89b86b1eeb87fb381e8118044813e84f6ad91a9594238"
+    },
+    {
+      "url": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "file": "catalog.txt",
+      "sha256": "38a7c8c19b07bb3b2a659769acf4e5611a261732727d8e541c52ce691ab607aa",
+      "version": "3.23",
+      "distanceColumnUnit": "kpc"
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-70/",
+      "id": "NGC 300",
+      "error": "Published galaxy fact is implausibly near; requires independent source, not blind import"
+    }
+  ],
+  "dsoKnown": 163,
+  "dsoTotal": 200,
+  "starsKnown": 3384,
+  "starsTotal": 3454
+}

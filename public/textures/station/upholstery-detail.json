@@ -1,0 +1,12 @@
+{
+  "generator": "tools/bake_observatory_weave.py",
+  "licence": "project ISC",
+  "file": "micro_upholstery.png",
+  "size": 1024,
+  "tileMeters": 0.1152,
+  "yarnPitchMeters": 0.0009,
+  "reliefMeters": 7.5e-05,
+  "packing": "normalXY/roughness/AO",
+  "normalConvention": "OpenGL +Y, PNG rows down, Texture.flipY=true",
+  "rgbaMipBytes": 5592405
+}

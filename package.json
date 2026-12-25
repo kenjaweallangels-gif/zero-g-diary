@@ -1,0 +1,58 @@
+{
+  "name": "zero-g-diary",
+  "version": "1.8.0-rc.4",
+  "description": "Zero G Diary (Orbital Station Aurora) — open-source hard-science orbital spaceflight simulator (Three.js/WebGL2 + portable C++17 core + UE5 Alpha)",
+  "main": "desktop/main.js",
+  "scripts": {
+    "test": "node tools/astro-test.mjs",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "desktop": "vite build && electron .",
+    "desktop:run": "electron .",
+    "desktop:gpu-info": "electron . --gpu-info",
+    "dist:linux": "vite build && node desktop/tools/make-icon.mjs --if-missing && electron-builder --config desktop/electron-builder.yml --linux AppImage deb dir --x64 --publish never",
+    "dist:win": "vite build && node desktop/tools/make-icon.mjs --if-missing && electron-builder --config desktop/electron-builder.yml --win portable nsis dir --x64 --publish never",
+    "dist:mac": "vite build && node desktop/tools/make-icon.mjs --if-missing && electron-builder --config desktop/electron-builder.yml --mac dir dmg --publish never"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kenjaweallangels-gif/zero-g-diary.git"
+  },
+  "keywords": [
+    "space-simulator",
+    "orbital-mechanics",
+    "threejs",
+    "webgl2",
+    "cpp17",
+    "astronomy",
+    "unreal-engine-5",
+    "open-source",
+    "vr",
+    "education"
+  ],
+  "author": "Zero G Diary Maintainers",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kenjaweallangels-gif/zero-g-diary/issues"
+  },
+  "homepage": "https://github.com/kenjaweallangels-gif/zero-g-diary#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "three": "^0.186.1",
+    "three-mesh-bvh": "^0.9.15"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "electron": "44.7.0",
+    "electron-builder": "26.17.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "^1.56.1",
+    "vite": "^8.3.5",
+    "zod": "4.6.7"
+  },
+  "desktopName": "orbital-station-aurora.desktop"
+}

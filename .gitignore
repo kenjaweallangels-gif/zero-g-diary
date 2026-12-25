@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+ue5/build/
+.DS_Store
+Thumbs.db
+*.deb
+*.tar.gz
+*.AppImage
+*.exe
+*.zip
+*.log

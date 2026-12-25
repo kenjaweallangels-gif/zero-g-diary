@@ -1,0 +1,1047 @@
+{
+  "schema": 1,
+  "reference": "Approximate catalogue distances from Earth; not a cosmology solver or a live observation.",
+  "entries": {
+    "IC 2944": {
+      "lightYears": 6000.0,
+      "approximate": true,
+      "sourceText": "6,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-100/"
+    },
+    "NGC 2070": {
+      "lightYears": 170000.0,
+      "approximate": true,
+      "sourceText": "170,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-103/"
+    },
+    "NGC 6826": {
+      "lightYears": 2200.0,
+      "approximate": true,
+      "sourceText": "2,200 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-15/"
+    },
+    "NGC 891": {
+      "lightYears": 35000000.0,
+      "approximate": true,
+      "sourceText": "35 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-23/"
+    },
+    "NGC 6960": {
+      "lightYears": 2000.0,
+      "approximate": true,
+      "sourceText": "2,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-34/"
+    },
+    "NGC 4565": {
+      "lightYears": 40000000.0,
+      "approximate": true,
+      "sourceText": "40 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-38/"
+    },
+    "NGC 2392": {
+      "lightYears": 5000.0,
+      "approximate": true,
+      "sourceText": "5,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-39/"
+    },
+    "NGC 3242": {
+      "lightYears": 1400.0,
+      "approximate": true,
+      "sourceText": "1,400 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-59/"
+    },
+    "NGC 6543": {
+      "lightYears": 3000.0,
+      "approximate": true,
+      "sourceText": "3,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-6/"
+    },
+    "NGC 7293": {
+      "lightYears": 650.0,
+      "approximate": true,
+      "sourceText": "650 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/"
+    },
+    "NGC 55": {
+      "lightYears": 6500000.0,
+      "approximate": true,
+      "sourceText": "6.5 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-72/"
+    },
+    "NGC 6231": {
+      "lightYears": 5600.0,
+      "approximate": true,
+      "sourceText": "5,600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-76/"
+    },
+    "NGC 5128": {
+      "lightYears": 11000000.0,
+      "approximate": true,
+      "sourceText": "11 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-77/"
+    },
+    "NGC 5139": {
+      "lightYears": 17000.0,
+      "approximate": true,
+      "sourceText": "17,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-80/"
+    },
+    "NGC 6087": {
+      "lightYears": 3500.0,
+      "approximate": true,
+      "sourceText": "3,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-89/"
+    },
+    "NGC 3372": {
+      "lightYears": 7500.0,
+      "approximate": true,
+      "sourceText": "7,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-92/"
+    },
+    "NGC 6752": {
+      "lightYears": 13000.0,
+      "approximate": true,
+      "sourceText": "13,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-93/"
+    },
+    "NGC 4755": {
+      "lightYears": 6500.0,
+      "approximate": true,
+      "sourceText": "6,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-94/"
+    },
+    "NGC 2516": {
+      "lightYears": 1000.0,
+      "approximate": true,
+      "sourceText": "1,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-96/"
+    },
+    "M1": {
+      "lightYears": 6500.0,
+      "approximate": true,
+      "sourceText": "6,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-1/"
+    },
+    "M10": {
+      "lightYears": 15000.0,
+      "approximate": true,
+      "sourceText": "15,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-10/"
+    },
+    "M100": {
+      "lightYears": 56000000.0,
+      "approximate": true,
+      "sourceText": "56 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-100/"
+    },
+    "M101": {
+      "lightYears": 25000000.0,
+      "approximate": true,
+      "sourceText": "25 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-101/"
+    },
+    "M102": {
+      "lightYears": 44000000.0,
+      "approximate": true,
+      "sourceText": "44 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-102/"
+    },
+    "M104": {
+      "lightYears": 28000000.0,
+      "approximate": true,
+      "sourceText": "28 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-104/"
+    },
+    "M105": {
+      "lightYears": 32000000.0,
+      "approximate": true,
+      "sourceText": "32 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-105/"
+    },
+    "M106": {
+      "lightYears": 24000000.0,
+      "approximate": true,
+      "sourceText": "24 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-106/"
+    },
+    "M107": {
+      "lightYears": 20000.0,
+      "approximate": true,
+      "sourceText": "20,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-107/"
+    },
+    "M108": {
+      "lightYears": 46000000.0,
+      "approximate": true,
+      "sourceText": "46 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-108/"
+    },
+    "M109": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-109/"
+    },
+    "M11": {
+      "lightYears": 6200.0,
+      "approximate": true,
+      "sourceText": "6,200 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-11/"
+    },
+    "M110": {
+      "lightYears": 2700000.0,
+      "approximate": true,
+      "sourceText": "2.7 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-110/"
+    },
+    "M12": {
+      "lightYears": 23000.0,
+      "approximate": true,
+      "sourceText": "23,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-12/"
+    },
+    "M13": {
+      "lightYears": 25000.0,
+      "approximate": true,
+      "sourceText": "25,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"
+    },
+    "M14": {
+      "lightYears": 29000.0,
+      "approximate": true,
+      "sourceText": "29,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-14/"
+    },
+    "M15": {
+      "lightYears": 33600.0,
+      "approximate": true,
+      "sourceText": "33,600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-15/"
+    },
+    "M16": {
+      "lightYears": 7000.0,
+      "approximate": true,
+      "sourceText": "7,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-16/"
+    },
+    "M17": {
+      "lightYears": 5500.0,
+      "approximate": true,
+      "sourceText": "5,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-17/"
+    },
+    "M19": {
+      "lightYears": 28500.0,
+      "approximate": true,
+      "sourceText": "28,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-19/"
+    },
+    "M2": {
+      "lightYears": 37000.0,
+      "approximate": true,
+      "sourceText": "37,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-2/"
+    },
+    "M20": {
+      "lightYears": 5000.0,
+      "approximate": true,
+      "sourceText": "5,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-20/"
+    },
+    "M22": {
+      "lightYears": 10000.0,
+      "approximate": true,
+      "sourceText": "10,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-22/"
+    },
+    "M24": {
+      "lightYears": 10000.0,
+      "approximate": true,
+      "sourceText": "10,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-24/"
+    },
+    "M27": {
+      "lightYears": 1200.0,
+      "approximate": true,
+      "sourceText": "1,200 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-27/"
+    },
+    "M28": {
+      "lightYears": 18000.0,
+      "approximate": true,
+      "sourceText": "18,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-28/"
+    },
+    "M3": {
+      "lightYears": 34000.0,
+      "approximate": true,
+      "sourceText": "34,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-3/"
+    },
+    "M30": {
+      "lightYears": 28000.0,
+      "approximate": true,
+      "sourceText": "28,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-30/"
+    },
+    "M31": {
+      "lightYears": 2500000.0,
+      "approximate": true,
+      "sourceText": "2.5 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/"
+    },
+    "M32": {
+      "lightYears": 2500000.0,
+      "approximate": true,
+      "sourceText": "2.5 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-32/"
+    },
+    "M33": {
+      "lightYears": 3000000.0,
+      "approximate": true,
+      "sourceText": "About 3 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/"
+    },
+    "M35": {
+      "lightYears": 2800.0,
+      "approximate": true,
+      "sourceText": "2,800 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-35/"
+    },
+    "M4": {
+      "lightYears": 5500.0,
+      "approximate": true,
+      "sourceText": "5,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-4/"
+    },
+    "M42": {
+      "lightYears": 1500.0,
+      "approximate": true,
+      "sourceText": "1,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-42/"
+    },
+    "M43": {
+      "lightYears": 1600.0,
+      "approximate": true,
+      "sourceText": "1,600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-43/"
+    },
+    "M44": {
+      "lightYears": 600.0,
+      "approximate": true,
+      "sourceText": "600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-44/"
+    },
+    "M45": {
+      "lightYears": 445.0,
+      "approximate": true,
+      "sourceText": "445 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-45/"
+    },
+    "M46": {
+      "lightYears": 5400.0,
+      "approximate": true,
+      "sourceText": "5,400 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-46/"
+    },
+    "M48": {
+      "lightYears": 2500.0,
+      "approximate": true,
+      "sourceText": "2,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-48/"
+    },
+    "M49": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-49/"
+    },
+    "M5": {
+      "lightYears": 25000.0,
+      "approximate": true,
+      "sourceText": "25,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-5/"
+    },
+    "M51": {
+      "lightYears": 31000000.0,
+      "approximate": true,
+      "sourceText": "31 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-51/"
+    },
+    "M53": {
+      "lightYears": 59700.0,
+      "approximate": true,
+      "sourceText": "59,700 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-53/"
+    },
+    "M54": {
+      "lightYears": 90000.0,
+      "approximate": true,
+      "sourceText": "90,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-54/"
+    },
+    "M55": {
+      "lightYears": 20000.0,
+      "approximate": true,
+      "sourceText": "20,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-55/"
+    },
+    "M56": {
+      "lightYears": 33000.0,
+      "approximate": true,
+      "sourceText": "33,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-56/"
+    },
+    "M57": {
+      "lightYears": 2000.0,
+      "approximate": true,
+      "sourceText": "2,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-57/"
+    },
+    "M58": {
+      "lightYears": 62000000.0,
+      "approximate": true,
+      "sourceText": "62 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-58/"
+    },
+    "M59": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-59/"
+    },
+    "M60": {
+      "lightYears": 54000000.0,
+      "approximate": true,
+      "sourceText": "54 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-60/"
+    },
+    "M61": {
+      "lightYears": 55000000.0,
+      "approximate": true,
+      "sourceText": "55 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-61/"
+    },
+    "M62": {
+      "lightYears": 22200.0,
+      "approximate": true,
+      "sourceText": "22,200 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-62/"
+    },
+    "M63": {
+      "lightYears": 27000000.0,
+      "approximate": true,
+      "sourceText": "27 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-63/"
+    },
+    "M64": {
+      "lightYears": 17000000.0,
+      "approximate": true,
+      "sourceText": "17 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-64/"
+    },
+    "M65": {
+      "lightYears": 35000000.0,
+      "approximate": true,
+      "sourceText": "35 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-65/"
+    },
+    "M66": {
+      "lightYears": 35000000.0,
+      "approximate": true,
+      "sourceText": "35 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-66/"
+    },
+    "M67": {
+      "lightYears": 2800.0,
+      "approximate": true,
+      "sourceText": "~2,800 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-67/"
+    },
+    "M68": {
+      "lightYears": 33000.0,
+      "approximate": true,
+      "sourceText": "33,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-68/"
+    },
+    "M69": {
+      "lightYears": 29700.0,
+      "approximate": true,
+      "sourceText": "29,700 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-69/"
+    },
+    "M7": {
+      "lightYears": 980.0,
+      "approximate": true,
+      "sourceText": "980 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-7/"
+    },
+    "M70": {
+      "lightYears": 30000.0,
+      "approximate": true,
+      "sourceText": "30,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-70/"
+    },
+    "M71": {
+      "lightYears": 13000.0,
+      "approximate": true,
+      "sourceText": "13,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-71/"
+    },
+    "M72": {
+      "lightYears": 50000.0,
+      "approximate": true,
+      "sourceText": "50,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-72/"
+    },
+    "M74": {
+      "lightYears": 32000000.0,
+      "approximate": true,
+      "sourceText": "32 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-74/"
+    },
+    "M75": {
+      "lightYears": 67500.0,
+      "approximate": true,
+      "sourceText": "67,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-75/"
+    },
+    "M76": {
+      "lightYears": 3400.0,
+      "approximate": true,
+      "sourceText": "~3,400 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-76/"
+    },
+    "M77": {
+      "lightYears": 45000000.0,
+      "approximate": true,
+      "sourceText": "45 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-77/"
+    },
+    "M78": {
+      "lightYears": 1600.0,
+      "approximate": true,
+      "sourceText": "1,600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-78/"
+    },
+    "M79": {
+      "lightYears": 41000.0,
+      "approximate": true,
+      "sourceText": "41,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-79/"
+    },
+    "M8": {
+      "lightYears": 5200.0,
+      "approximate": true,
+      "sourceText": "5,200 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/"
+    },
+    "M80": {
+      "lightYears": 28000.0,
+      "approximate": true,
+      "sourceText": "28,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-80/"
+    },
+    "M81": {
+      "lightYears": 11600000.0,
+      "approximate": true,
+      "sourceText": "11.6 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/"
+    },
+    "M82": {
+      "lightYears": 12000000.0,
+      "approximate": true,
+      "sourceText": "12 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-82/"
+    },
+    "M83": {
+      "lightYears": 15000000.0,
+      "approximate": true,
+      "sourceText": "15 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-83/"
+    },
+    "M84": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-84/"
+    },
+    "M85": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-85/"
+    },
+    "M86": {
+      "lightYears": 52000000.0,
+      "approximate": true,
+      "sourceText": "52 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-86/"
+    },
+    "M87": {
+      "lightYears": 54000000.0,
+      "approximate": true,
+      "sourceText": "54 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-87/"
+    },
+    "M88": {
+      "lightYears": 63000000.0,
+      "approximate": true,
+      "sourceText": "63 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-88/"
+    },
+    "M89": {
+      "lightYears": 50000000.0,
+      "approximate": true,
+      "sourceText": "50 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-89/"
+    },
+    "M9": {
+      "lightYears": 25000.0,
+      "approximate": true,
+      "sourceText": "25,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-9/"
+    },
+    "M90": {
+      "lightYears": 59000000.0,
+      "approximate": true,
+      "sourceText": "59 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-90/"
+    },
+    "M91": {
+      "lightYears": 60000000.0,
+      "approximate": true,
+      "sourceText": "60 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-91/"
+    },
+    "M92": {
+      "lightYears": 27000.0,
+      "approximate": true,
+      "sourceText": "27,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-92/"
+    },
+    "M94": {
+      "lightYears": 16000000.0,
+      "approximate": true,
+      "sourceText": "16 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-94/"
+    },
+    "M95": {
+      "lightYears": 33000000.0,
+      "approximate": true,
+      "sourceText": "33 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-95/"
+    },
+    "M96": {
+      "lightYears": 35000000.0,
+      "approximate": true,
+      "sourceText": "35 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-96/"
+    },
+    "M98": {
+      "lightYears": 44000000.0,
+      "approximate": true,
+      "sourceText": "44 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-98/"
+    },
+    "M99": {
+      "lightYears": 55000000.0,
+      "approximate": true,
+      "sourceText": "55 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-99/"
+    },
+    "M6": {
+      "lightYears": 1601.4278145892097,
+      "approximate": true,
+      "distanceKpc": 0.491,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 5968
+    },
+    "M18": {
+      "lightYears": 4892.34566575115,
+      "approximate": true,
+      "distanceKpc": 1.5,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6148
+    },
+    "M21": {
+      "lightYears": 4240.032910317664,
+      "approximate": true,
+      "distanceKpc": 1.3,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6075
+    },
+    "M23": {
+      "lightYears": 2149.370529153339,
+      "approximate": true,
+      "distanceKpc": 0.659,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6044
+    },
+    "M25": {
+      "lightYears": 1999.3385954036366,
+      "approximate": true,
+      "distanceKpc": 0.613,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 10253
+    },
+    "M26": {
+      "lightYears": 5003.238834174843,
+      "approximate": true,
+      "distanceKpc": 1.534,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6219
+    },
+    "M29": {
+      "lightYears": 13046.255108669733,
+      "approximate": true,
+      "distanceKpc": 4.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6416
+    },
+    "M34": {
+      "lightYears": 1532.9349752686935,
+      "approximate": true,
+      "distanceKpc": 0.47,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1014
+    },
+    "M36": {
+      "lightYears": 4240.032910317664,
+      "approximate": true,
+      "distanceKpc": 1.3,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1863
+    },
+    "M37": {
+      "lightYears": 4510.7427038225605,
+      "approximate": true,
+      "distanceKpc": 1.383,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1994
+    },
+    "M38": {
+      "lightYears": 4240.032910317664,
+      "approximate": true,
+      "distanceKpc": 1.3,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1817
+    },
+    "M39": {
+      "lightYears": 825.1756356233607,
+      "approximate": true,
+      "distanceKpc": 0.253,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6576
+    },
+    "M41": {
+      "lightYears": 2315.7102817888776,
+      "approximate": true,
+      "distanceKpc": 0.71,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2164
+    },
+    "M47": {
+      "lightYears": 1598.1662508120423,
+      "approximate": true,
+      "distanceKpc": 0.49,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2277
+    },
+    "M50": {
+      "lightYears": 3261.5637771674333,
+      "approximate": true,
+      "distanceKpc": 1.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2194
+    },
+    "M52": {
+      "lightYears": 499.01925790661727,
+      "approximate": true,
+      "distanceKpc": 0.153,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 7084
+    },
+    "M93": {
+      "lightYears": 3587.7201548841767,
+      "approximate": true,
+      "distanceKpc": 1.1,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2300
+    },
+    "M97": {
+      "lightYears": 2025.431105620976,
+      "approximate": true,
+      "distanceKpc": 0.621,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 3333
+    },
+    "M103": {
+      "lightYears": 9784.6913315023,
+      "approximate": true,
+      "distanceKpc": 3.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 589
+    },
+    "LMC": {
+      "lightYears": 162980.34194505663,
+      "approximate": true,
+      "distanceKpc": 49.97,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 7
+    },
+    "IC 2391": {
+      "lightYears": 574.0352247814682,
+      "approximate": true,
+      "distanceKpc": 0.176,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 9017
+    },
+    "NGC 3532": {
+      "lightYears": 1620.9971972522144,
+      "approximate": true,
+      "distanceKpc": 0.497,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 3284
+    },
+    "IC 4592": {
+      "lightYears": 521.8502043467894,
+      "approximate": true,
+      "distanceKpc": 0.16,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 10150
+    },
+    "NGC 7000": {
+      "lightYears": 1800.0,
+      "approximate": true,
+      "sourceText": "1,800 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-20/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6494
+    },
+    "NGC 869": {
+      "lightYears": 7500.0,
+      "approximate": true,
+      "sourceText": "7,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 854
+    },
+    "NGC 884": {
+      "lightYears": 7500.0,
+      "approximate": true,
+      "sourceText": "7,500 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-14/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 868
+    },
+    "NGC 2264": {
+      "lightYears": 1206.7785975519503,
+      "approximate": true,
+      "distanceKpc": 0.37,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2146
+    },
+    "IC 4605": {
+      "lightYears": 554.4658421184637,
+      "approximate": true,
+      "distanceKpc": 0.17,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 10163
+    },
+    "NGC 104": {
+      "lightYears": 16700.0,
+      "approximate": true,
+      "sourceText": "16,700 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-106/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 143
+    },
+    "NGC 1499": {
+      "lightYears": 1304.6255108669734,
+      "approximate": true,
+      "distanceKpc": 0.4,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1428
+    },
+    "IC 4604": {
+      "lightYears": 521.8502043467894,
+      "approximate": true,
+      "distanceKpc": 0.16,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 10162
+    },
+    "NGC 1788": {
+      "lightYears": 3261.5637771674333,
+      "approximate": true,
+      "distanceKpc": 1.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1699
+    },
+    "NGC 6025": {
+      "lightYears": 2508.142544641756,
+      "approximate": true,
+      "distanceKpc": 0.769,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 5608
+    },
+    "NGC 6397": {
+      "lightYears": 7800.0,
+      "approximate": true,
+      "sourceText": "7,800 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-86/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 5960
+    },
+    "NGC 2238": {
+      "lightYears": 5218.502043467894,
+      "approximate": true,
+      "distanceKpc": 1.6,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2123
+    },
+    "IC 1287": {
+      "lightYears": 782.7753065201839,
+      "approximate": true,
+      "distanceKpc": 0.24,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 8270
+    },
+    "NGC 3766": {
+      "lightYears": 5691.428791157171,
+      "approximate": true,
+      "distanceKpc": 1.745,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 3504
+    },
+    "NGC 752": {
+      "lightYears": 1493.7962099426845,
+      "approximate": true,
+      "distanceKpc": 0.458,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 745
+    },
+    "NGC 2477": {
+      "lightYears": 4000.0,
+      "approximate": true,
+      "sourceText": "4,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-71/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 2325
+    },
+    "NGC 6124": {
+      "lightYears": 1532.9349752686935,
+      "approximate": true,
+      "distanceKpc": 0.47,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 5702
+    },
+    "IC 4703": {
+      "lightYears": 6999.315865801312,
+      "approximate": true,
+      "distanceKpc": 2.146,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6146
+    },
+    "NGC 6992": {
+      "lightYears": 2000.0,
+      "approximate": true,
+      "sourceText": "2,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-33/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6487
+    },
+    "NGC 457": {
+      "lightYears": 5218.502043467894,
+      "approximate": true,
+      "distanceKpc": 1.6,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 471
+    },
+    "Fornax Dwarf Spheroidal": {
+      "lightYears": 440311.1099176035,
+      "approximate": true,
+      "distanceKpc": 135.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 36
+    },
+    "Sculptor Dwarf Elliptical": {
+      "lightYears": 270709.793504897,
+      "approximate": true,
+      "distanceKpc": 83.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 32
+    },
+    "NGC 300": {
+      "lightYears": 6457896.278791518,
+      "approximate": true,
+      "distanceKpc": 1980.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 330
+    },
+    "NGC 1300": {
+      "lightYears": 73711341.36398399,
+      "approximate": true,
+      "distanceKpc": 22600.0,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 1248
+    },
+    "NGC 253": {
+      "lightYears": 10000000.0,
+      "approximate": true,
+      "sourceText": "10 million light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-65/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 284
+    },
+    "Hyades": {
+      "lightYears": 153.29349752686937,
+      "approximate": true,
+      "distanceKpc": 0.047,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 5
+    },
+    "Coalsack Nebula": {
+      "lightYears": 600.0,
+      "approximate": true,
+      "sourceText": "600 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-99/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 6
+    },
+    "Cave Nebula": {
+      "lightYears": 3000.0,
+      "approximate": true,
+      "sourceText": "3,000 light-years",
+      "source": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-9/",
+      "identitySource": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 4
+    },
+    "IC 2602": {
+      "lightYears": 543.7842207482404,
+      "approximate": true,
+      "distanceKpc": 0.166725,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRow": 9182
+    },
+    "Double Cluster": {
+      "lightYears": 6780.791092731094,
+      "approximate": true,
+      "source": "https://github.com/Stellarium/stellarium/blob/master/nebulae/default/catalog.txt",
+      "sourceRows": [
+        854,
+        868
+      ]
+    },
+    "SMC": {
+      "lightYears": 200000,
+      "approximate": true,
+      "source": "https://science.nasa.gov/photojournal/wises-view-of-a-wispy-cloud/"
+    },
+    "Horsehead Nebula": {
+      "lightYears": 1500,
+      "approximate": true,
+      "source": "https://science.nasa.gov/asset/hubble/horsehead-nebula-infrared/"
+    }
+  }
+}
