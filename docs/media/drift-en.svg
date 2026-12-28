@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" role="img">
+<title>Drift speed after one push</title>
+<rect width="920" height="340" rx="14" fill="#091929"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#c2d6e6" font-size="17">
+<text x="32" y="40" fill="#f7fcff" font-weight="bold" letter-spacing="2">DRIFT  /  SPEED  ·  m/s</text>
+<text x="884" y="40" fill="#91abc1" text-anchor="end">C++17   /   21 °C   /   90 kg</text>
+<text x="63" y="86" fill="#c2d6e6" text-anchor="end">2.0</text>
+<path d="M85 80 H632" stroke="#31485b"/>
+<text x="63" y="148.39999999999998" fill="#c2d6e6" text-anchor="end">1.8</text>
+<path d="M85 142.39999999999998 H632" stroke="#31485b"/>
+<text x="63" y="210.79999999999995" fill="#c2d6e6" text-anchor="end">1.6</text>
+<path d="M85 204.79999999999995 H632" stroke="#31485b"/>
+<text x="63" y="273.20000000000005" fill="#c2d6e6" text-anchor="end">1.4</text>
+<path d="M85 267.20000000000005 H632" stroke="#31485b"/>
+<text x="85.0" y="314" fill="#c2d6e6" text-anchor="middle">0</text>
+<path d="M85.0 68 V288" stroke="#233d52"/>
+<text x="176.0" y="314" fill="#c2d6e6" text-anchor="middle">10</text>
+<path d="M176.0 68 V288" stroke="#233d52"/>
+<text x="267.0" y="314" fill="#c2d6e6" text-anchor="middle">20</text>
+<path d="M267.0 68 V288" stroke="#233d52"/>
+<text x="358.0" y="314" fill="#c2d6e6" text-anchor="middle">30</text>
+<path d="M358.0 68 V288" stroke="#233d52"/>
+<text x="449.0" y="314" fill="#c2d6e6" text-anchor="middle">40</text>
+<path d="M449.0 68 V288" stroke="#233d52"/>
+<text x="540.0" y="314" fill="#c2d6e6" text-anchor="middle">50</text>
+<path d="M540.0 68 V288" stroke="#233d52"/>
+<text x="631.0" y="314" fill="#c2d6e6" text-anchor="middle">60</text>
+<path d="M631.0 68 V288" stroke="#233d52"/>
+<text x="663" y="314" fill="#c2d6e6" >seconds</text>
+<polyline points="85.0,80.0 176.0,80.0 267.0,80.0 358.0,80.0 449.0,80.0 540.0,80.0 631.0,80.0" fill="none" stroke="#73e6d5" stroke-width="3"/>
+<circle cx="85.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="176.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="267.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="358.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="449.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="540.0" cy="80.0" r="5" fill="#73e6d5"/>
+<circle cx="631.0" cy="80.0" r="5" fill="#73e6d5"/>
+<text x="662" y="86.0" fill="#73e6d5" >Vacuum</text>
+<text x="885" y="87.0" fill="#73e6d5" text-anchor="end" font-size="22" font-weight="bold">2.000</text>
+<polyline points="85.0,80.0 176.0,102.1 267.0,122.6 358.0,141.8 449.0,159.8 540.0,176.7 631.0,192.5" fill="none" stroke="#82bbff" stroke-width="3"/>
+<circle cx="85.0" cy="80.0" r="5" fill="#82bbff"/>
+<circle cx="176.0" cy="102.1" r="5" fill="#82bbff"/>
+<circle cx="267.0" cy="122.6" r="5" fill="#82bbff"/>
+<circle cx="358.0" cy="141.8" r="5" fill="#82bbff"/>
+<circle cx="449.0" cy="159.8" r="5" fill="#82bbff"/>
+<circle cx="540.0" cy="176.7" r="5" fill="#82bbff"/>
+<circle cx="631.0" cy="192.5" r="5" fill="#82bbff"/>
+<text x="662" y="198.526544" fill="#82bbff" >50.66 kPa</text>
+<text x="885" y="199.526544" fill="#82bbff" text-anchor="end" font-size="22" font-weight="bold">1.639</text>
+<polyline points="85.0,80.0 176.0,122.6 267.0,159.8 358.0,192.5 449.0,221.5 540.0,247.4 631.0,270.7" fill="none" stroke="#ffb766" stroke-width="3"/>
+<circle cx="85.0" cy="80.0" r="5" fill="#ffb766"/>
+<circle cx="176.0" cy="122.6" r="5" fill="#ffb766"/>
+<circle cx="267.0" cy="159.8" r="5" fill="#ffb766"/>
+<circle cx="358.0" cy="192.5" r="5" fill="#ffb766"/>
+<circle cx="449.0" cy="221.5" r="5" fill="#ffb766"/>
+<circle cx="540.0" cy="247.4" r="5" fill="#ffb766"/>
+<circle cx="631.0" cy="270.7" r="5" fill="#ffb766"/>
+<text x="662" y="276.66944" fill="#ffb766" >101.33 kPa</text>
+<text x="885" y="277.66944" fill="#ffb766" text-anchor="end" font-size="22" font-weight="bold">1.389</text>
+</g></svg>

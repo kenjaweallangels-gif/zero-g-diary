@@ -1,17 +1,18 @@
-# Zero G Diary · Orbital Station Aurora (Kepler Shift) — Roadmap / План развития
+**English**　/　[Русский](ROADMAP-RU.md)　·　[Zero G Diary](README.md)　·　[Concepts](docs/vision.md)
 
-**[English README](README.md)** · **[Русский README](README-RU.md)** · **[Symbiosis Plan (EN)](docs/SYMBIOSIS-PLAN-EN.md)** · **[План симбиоза (RU)](docs/SYMBIOSIS-PLAN-RU.md)**
+# Roadmap
 
-Zero G Diary · Orbital Station Aurora (*Kepler Shift*) is built in grounded, test-verified increments fusing real orbital physics with a player-adaptive sci-fi mystery. All three working names remain paired while the unified symbiosis develops.
+The station simulator comes first. The story project, *Kepler Shift*, explores how the same instruments can support a mystery. Version numbers below are design targets. See the [release pages](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) for what you can play today.
 
----
+| Available | Focus |
+|---|---|
+| [Laptop Edition](docs/editions/laptop.md) | Three.js, WebGL 2, Electron |
+| [UE5 public alpha](docs/editions/ue5.md) | Linux, Meridian, Istok and H1 preview |
+| [Portable C++17 core](CONTRIBUTING.md#cpp) | Ten CTest suites and a drift experiment |
 
-## Released / Active Foundations
-- **Gen 1 · Laptop Edition (`1.8.0-rc.4`)** — Three.js 0.186 + WebGL 2 + Electron 44 (`497 MiB` AppImage). Runs on laptops and integrated GPUs.
-- **Gen 2 · Portable C++17 Core** — 29 dependency-free headers verified by **10 CTest suites** (`g++`, `clang++`, `MSVC`) plus `drift-demo` CSV experiment (including R4 EVA radiator servicing / two-body impact physics, VECTOR training breach gas-loss clamp, and `NarrativeCore.h` / `native-narrative-campaign` for *Kepler Shift*).
-- **Gen 2 · UE5 Public Alpha (`0.3.0-alpha.2`, Linux x64)** — Native UE 5.8.3 (`Vulkan SM6`, Win64 scripts ready): Istok laboratory, optical photometer (`900 s` eclipse curve), Meridian living quarters, privacy doors, drawers, H1 cockpit with live telemetry, body/eye alignment fix, portal-aware lighting culling, and `1,140/1,140` runtime checks.
+## Current simulator work · Istok-2
 
----
+Experiment rigs, liquid behaviour in microgravity, serviceable hardware and an external platform connected to the station. The next steps are to compare orbital and ground controls, make assemblies reproducible and document performance. Outside contributors can [propose a measurable test](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md).
 
 ## Phase 1 · The Abyss, Real Sky & Precision Optics (`0.4.0`)
 - Verified catalog stars (41,411 main catalog + 76,805 telescopic stars) and ESO/S. Brunier Milky Way with real dark-adaptation threshold shifts near sunlit Earth vs eclipse.
