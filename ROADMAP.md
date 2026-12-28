@@ -1,46 +1,53 @@
-**English**　/　[Русский](ROADMAP-RU.md)　·　[Zero G Diary](README.md)　·　[Concepts](docs/vision.md)
+**English** · [Русский](ROADMAP-RU.md) · [Zero G Diary](README.md)
 
-# Roadmap
+# Development roadmap
 
-The station simulator comes first. The story project, *Kepler Shift*, explores how the same instruments can support a mystery. Version numbers below are design targets. See the [release pages](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) for what you can play today.
+[**Laptop Edition 1.8.0-rc.4**](docs/editions/laptop.md) and [**UE5 0.3.0-alpha.2**](docs/editions/ue5.md) are the two downloadable Linux releases. This page describes work towards future releases. The simulator comes first.
 
-| Available | Focus |
-|---|---|
-| [Laptop Edition](docs/editions/laptop.md) | Three.js, WebGL 2, Electron |
-| [UE5 public alpha](docs/editions/ue5.md) | Linux, Meridian, Istok and H1 preview |
-| [Portable C++17 core](CONTRIBUTING.md#cpp) | Ten CTest suites and a drift experiment |
+## In development · Istok-2
 
-## Current simulator work · Istok-2
+The public UE5 alpha has an optical bench in **Istok**. **Istok-2** is a separate laboratory under development. The aim is to let people build an experiment, change one condition and see the effect on the equipment itself.
 
-Experiment rigs, liquid behaviour in microgravity, serviceable hardware and an external platform connected to the station. The next steps are to compare orbital and ground controls, make assemblies reproducible and document performance. Outside contributors can [propose a measurable test](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md).
+| Prototype · circular laboratory | Prototype · water in contact with a wick |
+| --- | --- |
+| ![Experiment stations around the perimeter of Istok-2](docs/media/istok2-hall.png) | ![Water and wick test chamber](docs/media/istok2-wick.png) |
 
-## Phase 1 · The Abyss, Real Sky & Precision Optics (`0.4.0`)
-- Verified catalog stars (41,411 main catalog + 76,805 telescopic stars) and ESO/S. Brunier Milky Way with real dark-adaptation threshold shifts near sunlit Earth vs eclipse.
-- Seamless `1× → 10× → archive detail` spherical observatory zoom with 160 registered DSO plates, Earth-limb occlusion, sun guard, and PNG/WebM (`libwebm`) recording.
-- EVA helmet `1×–1000×` optical zoom and long-range station tracking up to 3,000 km.
+### What we want to verify before release
 
-## Phase 2 · From the Rotating Deck into Open Vacuum (`0.5.0`)
-- Complete 42-zone hull, hatch, and collision rework across zero-g axial modules and the artificial-gravity rotating ring (including Coriolis drift).
-- Full 1.80 m articulated body rig + inverse kinematics, handrail crawling, push-off impulse, and braking.
-- **EVA-07 & Fear of the Void**: Two working airlocks with pressure-cycle wait (silence tightening as air pumps to vacuum), 25 m physical tether wrapping around trusses, and limited cold-gas SAFER thrusters.
+- **Assembly.** Fit a component by hand, change its position, save the setup and reproduce the same configuration after loading.
+- **Fluids.** Compare how the same volume of water spreads along a wick in microgravity and under Earth gravity. Record the initial conditions so another player can repeat the test.
+- **Exterior work.** Reach the platform from the station, isolate one fixture and service it while neighbouring equipment keeps running.
+- **Performance.** Measure frame times inside the laboratory and on the platform. Publish the hardware, graphics settings and test route alongside the results.
 
-## Phase 3 · Full Manual H1 Orbital Flight (`0.6.0`)
-- Live H1 hatch seal compression physics and pressure-differential locks.
-- Seamless session: *station hub → pilot seat → undock → leave seat in microgravity mid-flight → manually fly around Aurora → align within 4 cm / 1.5 cm / 1° and dock*.
-- Multi-layer Earth atmosphere & dynamic clouds, LRO/LOLA Lunar relief, orbital eclipses, Saturn rings, and real tracked satellites.
+[Propose an experiment](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md) · [Test the public simulation core](CONTRIBUTING.md#cpp)
 
-## Phase 4 · Disaster Survival, Living Crew & Emergencies (`0.7.0`)
-- **Systemic Crisis Mechanics**: Micrometeoroid hull punctures & depressurization races (building on the VECTOR training breach core), power bus shorts & manual breaker rerouting, CO₂ scrubber saturation, thermal radiator damage (building on R4 EVA servicing), and debris conjunction emergencies.
-- **Stranded EVA & Rescue**: Depleted SAFER maneuvers, tether snagging, buddy rescue outside the hull.
-- **Expanded Station & Second Winged Craft**: Double habitable volume + second manned spacecraft with aft entry & mini-airlock.
-- **Human & AI Crew (Miko)**: Reactive NPC crewmates and AI companion Miko who monitor diagnostics, assist with repairs, and hold a local telemetry cache that bridges into the *Kepler Shift* mystery.
+## Planned simulator milestones
 
-## Phase 5 · Narrative Story Mode & Planetary Expeditions (`0.8.0`–`1.0.0`)
-- **Adaptive Story Campaign — *Kepler Shift* («Сдвиг Кеплера»):** Flexible hard-sci-fi detective thriller integrated directly into Aurora's real modules, `H1` spacecraft, `VECTOR` systems, and AI companion **Miko** — **Prologue** (*Meridian* / *Istok* / *H1* / *Delta-4* breach, Channel 14 `104.5 MHz`), **Act I** (GEO *Horizon* rotating ring / Helios, physical vs digital + Miko checksum clues), **Act II** (*Atlant* Moon → Mars, lunar clinic stealth & social mystery), and **Act III** (*Ark* at Europa, `World Partition Data Layers`, **4 adaptive endings** including *Clean Telemetry*). Master plan: **[EN](docs/SYMBIOSIS-PLAN-EN.md)** · **[RU](docs/SYMBIOSIS-PLAN-RU.md)** · Base script: **[EN](docs/narrative/KEPLER-SHIFT-EN.md)** · **[RU](docs/narrative/KEPLER-SHIFT-RU.md)**.
-- **Lunar, Mars & Venus Expeditions**: Powered descent, surface EVA on lunar regolith, and high-energy atmospheric reentry.
-- **Cooperative Multiplayer (1–5 Players)**: Multi-role crew (*Commander, Flight Engineer, EVA Specialist, Observatory/Navigation Officer, Medical/Life-Support*), shared persistent state, drop-in NPC replacement.
-- **100+ Deep-Space Destinations & Relativistic Proper Time**: Long-duration interplanetary & relativistic transit catalogs with light-delay communications.
+These are development targets. The [release notes](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) describe each shipped build.
 
-## Parallel Tracks · VR Immersion & Open Space Education
-- **OpenXR VR Support**: Stereoscopic presence to confront cosmic vertigo over the truss edge and experience orbital grandeur.
-- **Educational & Planetarium Mode**: Classroom presets for Keplerian mechanics, live telemetry plots, photometer eclipse curves, and real-sky astrometry.
+| Area | Goal |
+| --- | --- |
+| Observation | Follow a target from the naked-eye view into a telescope, account for Earth blocking the view and record observations. |
+| Spacewalks | Complete an airlock cycle, work along the truss with a tether and return using the suit propulsion unit. |
+| H1 spacecraft | Undock, fly around the station manually and dock again in one session. |
+| Station systems | Trace a leak or electrical fault, isolate the damaged section and restore service. |
+| Cooperation | Share an experiment with other players, divide responsibilities and compare readings from the same setup. |
+
+<details>
+<summary>Technical goals by milestone</summary>
+
+Version numbers are planning targets. Timing and scope may change.
+
+- **0.4 · Optics.** Star catalogue, dark adaptation, 1× to 10× magnification, solar protection, PNG and WebM capture.
+- **0.5 · Spacesuit.** Route and collision checks across 42 zones, motion in the rotating ring, two airlocks, a 25 m tether and a SAFER propulsion unit.
+- **0.6 · H1 flight.** Pressure interlocks, hatch seal compression, leaving the seat in flight and manual docking.
+- **0.7 · Emergencies.** Cabin pressure loss, power and air filtration failures, radiator damage, crew rescue and fault diagnosis.
+- **0.8–1.0 · Teamwork and expeditions.** Split duties between up to five participants. Longer-term targets include a second spacecraft, the Moon, Mars, Venus, communication delays and surface operations.
+
+</details>
+
+## Longer-term projects
+
+Teaching tools, OpenXR support and experiments in other orbital environments are longer-term goals. **Kepler Shift** is a separate story project about investigating contradictory station records. The narrative outline contains spoilers.
+
+[Concept gallery](docs/vision.md) · [Story outline](docs/narrative/KEPLER-SHIFT-EN.md) · [Simulation and story design](docs/SYMBIOSIS-PLAN-EN.md)

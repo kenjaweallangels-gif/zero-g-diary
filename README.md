@@ -1,69 +1,41 @@
-**English**　/　[Русский](README-RU.md)　 · 　[All downloads](https://github.com/kenjaweallangels-gif/zero-g-diary/releases)　 · 　[Contribute](CONTRIBUTING.md)　 · 　[Concept art](docs/vision.md)
+**English** · [Русский](README-RU.md) · [Linux downloads](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) · [Roadmap](ROADMAP.md)
 
 # Zero G Diary
 
-**Life and experiments aboard an orbital station**
+A first-person orbital station simulator for **Linux x86-64**. Push off a handrail and drift through a module. Measure the sunlight at a laboratory window as the station orbits Earth.
 
-Orbit is quiet until you have a job to do. Follow a handrail into the station, watch Earth slip into darkness, then measure the change in light from the Istok lab.
+| [WebGL · Outside the station](docs/editions/laptop.md) | [UE5 · Meridian living quarters](docs/editions/ue5.md) |
+| --- | --- |
+| [![Station truss, modules and Earth in the WebGL client](docs/media/web-eva.png)](docs/editions/laptop.md) | [![A view down the illuminated Meridian module in UE5](docs/media/meridian.jpg)](docs/editions/ue5.md) |
 
-![Istok above the Earth, seen from outside in WebGL](docs/media/web-eva.png)
+## Which version should I download?
 
-[![CI](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml/badge.svg)](https://github.com/kenjaweallangels-gif/zero-g-diary/actions/workflows/ci.yml)　[ISC](LICENSE)　·　[Data credits](THIRD-PARTY-NOTICES.md)　·　[Open issues](https://github.com/kenjaweallangels-gif/zero-g-diary/issues)
+**[Laptop Edition 1.8.0-rc.4 · Download and run](docs/editions/laptop.md)**
 
-## Choose a starting point
+Choose this for a first tour or a laptop with integrated graphics. One **497 MiB AppImage** runs the original WebGL 2 simulator. Move along handrails and push off to drift through a module. Switch to the free camera to inspect the truss and solar arrays from outside.
 
-Two editions share a station. Each has its own version numbers. The **Latest** label points to the Laptop release. Both downloads run on Linux x86-64.
+**[Unreal Engine 5 0.3.0-alpha.2 · Download and install](docs/editions/ue5.md)**
 
-| I want to… | Start here | What you need |
-|---|---|---|
-| Visit Meridian and use the photometer | [**UE5 · 0.3.0-alpha.2**](docs/editions/ue5.md) | Vulkan SM6 · DEB / TAR.GZ |
-| Explore on a laptop | [**Laptop · 1.8.0-rc.4**](docs/editions/laptop.md) | WebGL 2 · AppImage |
-| Edit the 3D scene in a browser | [Three.js · Vite](CONTRIBUTING.md#web) | Node.js 22.12+ · npm |
-| Run a physics experiment | [C++17 · drift-demo](CONTRIBUTING.md#cpp) | CMake 3.16+ · C++ compiler |
+Choose this for the station interiors and instruments. Change the lighting in Meridian, record a 15-minute light curve in the Istok lab and look around the H1 cockpit. Requires **Vulkan SM6**. Tested on Ubuntu 24.04. Choose the **DEB** for a menu shortcut or the **portable archive** to try it without installing.
 
-The game interface is primarily in Russian. There are no Windows or macOS installers in these releases.
+Both applications run locally. The in-game interface is mainly in **Russian**. Each edition has its own version numbers. GitHub’s *Latest* label points to Laptop Edition.
 
-| UE5 · Meridian living quarters | WebGL · Station overview |
-|---|---|
-| [![Interior](docs/media/meridian.jpg)](docs/editions/ue5.md) | [![Exterior](docs/media/web-overview.png)](docs/editions/laptop.md) |
+## Your first experiment in UE5
 
-## One push, three pressures
+**How much direct sunlight reaches the station window?** Go to the optical bench in Istok. Press **E** when prompted to start a recording. Compare the reading in lux with the view through the window. A run covers 900 seconds of simulation time.
 
-Push off at 2 m/s. How fast are you moving a minute later? The portable core compares a vacuum with two cabin pressures at 21 °C. With no wall impacts or further pushes, the model gives **2.000 m/s** in vacuum and **1.389 m/s** in still air at normal pressure. The drag area is an estimate.
+| Window in Istok | Photometer after a recording |
+| --- | --- |
+| ![Earth at night through the window](docs/media/istok-night.jpg) | ![Photometer screen with a completed 900-second light curve](docs/media/istok-photometer.jpg) |
 
-![Drift speed plotted from the CSV example](docs/media/drift-en.svg)
+## Development plans
 
-Reproduce the chart on Linux with Git, CMake and a C++17 compiler. No Unreal Editor or graphics card is required.
+The next simulation milestone is **Istok-2**, a laboratory for assembling experiments, comparing fluid behaviour in orbit and on Earth, and servicing equipment on an attached exterior platform. Cooperative experiments are a longer-term goal.
 
-```bash
-git clone --depth 1 https://github.com/kenjaweallangels-gif/zero-g-diary.git
-cd zero-g-diary
-cmake -S ue5 -B build
-cmake --build build --parallel 2
-ctest --test-dir build --output-on-failure
-./build/drift-demo
-```
+[Roadmap and prototype screenshots](ROADMAP.md) · [Suggest an experiment](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md)
 
-[Example](ue5/examples/drift.cpp)　·　[Drag model](ue5/Aurora/Source/Aurora/Public/FlightCore.h)　·　[Tests](ue5/tests)　·　[First contribution](CONTRIBUTING.md)
+## Source code and support
 
-> **What is open?** The WebGL client and portable C++17 simulation code are here. The UE5 download is a packaged application. This checkout lacks the full Unreal project and cannot rebuild that executable.
+The public repository includes the [WebGL client](CONTRIBUTING.md#web) and the [portable C++17 simulation core](CONTRIBUTING.md#cpp). The core includes a reproducible [drift experiment](ue5/examples/drift.cpp) and can be tested independently of Unreal. The UE5 application is distributed as a prebuilt Linux release.
 
-## In development · Istok-2
-
-A larger round lab puts experiment rigs around the walls. The next question is how a drop spreads when it meets a wick in microgravity. These are development captures. The new hall and fluid rigs are outside both public downloads.
-
-| Test hall | Water and a wick |
-|---|---|
-| ![Hall](docs/media/istok2-hall.png) | ![Wick experiment](docs/media/istok2-wick.png) |
-
-## Beyond the simulator
-
-**Kepler Shift** is a proposed story set on the same station. When two instruments disagree, which one do you trust? The script and narrative tests are public. The playable campaign, multiplayer and VR are planned.
-
-[![Lunar courier · early AI-assisted concept art, not gameplay](docs/media/lunar-courier.png)](docs/vision.md)
-
-*Lunar courier · AI-generated design study. No playable vehicle is implied.*
-
-[Concept gallery](docs/vision.md)　·　[Story outline (spoilers)](docs/narrative/KEPLER-SHIFT-EN.md)　·　[Roadmap](ROADMAP.md)　·　[Propose an experiment](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md)
-
-**English**　/　[Русский](README-RU.md)　·　[Report a bug](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md)　·　[Security](SECURITY.md)
+[Report a problem](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Contribute](CONTRIBUTING.md) · [All releases](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) · [License](LICENSE) · [Data and credits](THIRD-PARTY-NOTICES.md)

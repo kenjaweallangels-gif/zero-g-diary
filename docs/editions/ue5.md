@@ -1,16 +1,20 @@
-**English**　/　[Русский](ue5-RU.md)　·　[Zero G Diary](../../README.md)　·　[Laptop Edition](laptop.md)
+**English** · [Русский](ue5-RU.md) · [Zero G Diary](../../README.md) · [Laptop Edition](laptop.md)
 
 # Unreal Engine 5 · 0.3.0-alpha.2
 
-**Linux x86-64  ·  Vulkan SM6  ·  Ubuntu 24.04**　/　[GitHub Release](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/ue5-0.3.0-alpha.2)
+**Linux x86-64 · Vulkan SM6 · Tested on Ubuntu 24.04 · Mainly Russian interface**
 
-Explore Meridian, dim the lights and watch the Earth from Istok. This public alpha includes the optical photometer and a preview of the H1 cockpit.
+Start in the Meridian living quarters, visit the optical bench in Istok and take a look inside the H1 cockpit. The application runs independently of the Unreal Editor.
 
-![Meridian living quarters in UE5](../media/meridian.jpg)
+## Download and launch
 
-### Ubuntu · [Download DEB · 1061 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/zero-g-diary_0.3.0.alpha.2_amd64.deb)
+Both packages contain the same build. Choose one. Open a terminal in your download folder. The first command checks the SHA-256 digest. Continue only if it passes.
 
-Use the filename shown in GitHub Assets. The original checksum manifest uses a tilde before “alpha”, while the GitHub download uses a dot. The digest below is the same. Run the check in the download folder and continue only if it passes.
+### Install with APT
+
+[Download DEB · 1061 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/zero-g-diary_0.3.0.alpha.2_amd64.deb)
+
+Installation adds a shortcut to your application menu. The original SHA256SUMS.txt uses a tilde before alpha. The command below uses the filename on GitHub with a dot.
 
 ```bash
 printf '%s  %s\n' '6243f2199e4619a7efc50a026dd729d449a1799066d37e3a261c59ca144a293f' 'zero-g-diary_0.3.0.alpha.2_amd64.deb' | sha256sum -c -
@@ -21,9 +25,11 @@ sudo apt install ./zero-g-diary_0.3.0.alpha.2_amd64.deb
 zero-g-diary
 ```
 
-### Portable alternative · [TAR.GZ · 1121 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/ZeroGDiary-0.3.0-alpha.2-linux-x64.tar.gz)
+### Run without installing
 
-Use this instead of the DEB to try the same build without installing it. Verify the archive before unpacking.
+[Download TAR.GZ · 1121 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/ZeroGDiary-0.3.0-alpha.2-linux-x64.tar.gz)
+
+Extract the archive into a writable folder.
 
 ```bash
 printf '%s  %s\n' '4577d9b76bb771fd8e9cc49aa231358b4bddce70ca19f62cbfa1a903b4996196' 'ZeroGDiary-0.3.0-alpha.2-linux-x64.tar.gz' | sha256sum -c -
@@ -35,25 +41,24 @@ cd ZeroGDiary-0.3.0-alpha.2-linux-x64
 ./Aurora.sh -SaveToUserDir -ResX=1920 -ResY=1080 -windowed
 ```
 
-Optional per-user install from this folder — `./install-linux.sh`. Remove with — `./uninstall-linux.sh`.
+After extraction, you can optionally install for the current user with `./install-linux.sh`. Use `./uninstall-linux.sh` to remove that installation.
 
-## First visit
+![Meridian living quarters](../media/meridian.jpg)
 
-In Meridian, press **L** and watch the light on the walls. Turn your head, then pause and resume. If the torso moves away from the viewpoint, report the rotation and room. In Istok, try the 900-second photometer series.
+## Your first few minutes on board
 
-| H1 | Istok |
-|---|---|
-| ![H1 cockpit preview](../media/h1-cockpit.jpg) | ![Photometer readout](../media/istok-photometer.jpg) |
+1. Press **L** in Meridian. Watch how the lighting changes along the walls and around the hatches.
+2. Approach the optical bench in Istok. When prompted, press **E** to start a recording. The photometer measures illuminance at the window in lux.
+3. Let the recording run for 900 seconds of simulation time. Compare the curve with the view of Earth. The shape depends on where the station was in its orbit when you started.
 
-## What changed in alpha 2
+| Optical bench | H1 cockpit |
+| --- | --- |
+| ![Photometer readings over 900 seconds](../media/istok-photometer.jpg) | ![H1 instruments](../media/h1-cockpit.jpg) |
 
-- The body follows the astronaut independently of head rotation. Automated checks include a paused 180° turn.
-- Lights behind closed sightlines are culled. Interior shadow resolution was reduced.
-- On one RTX 3060 at 1920 × 1080, the median GPU time in Meridian fell from 62.55 to 44.19 ms. The exterior view reached a median 44.86 FPS. These were different scenes. Results vary by machine.
-- The release passed 1,140 runtime checks and seven CTest suites at packaging time. Please report any remaining body or lighting issues.
+## Changes in alpha 2
 
-## Scope
+The astronaut’s body now stays in place when you turn your head. The simulator skips lights in hidden compartments and reduces interior shadow resolution to lower GPU load.
 
-This package runs without the Unreal Editor. The public tree exposes portable headers and tests. The full UE project, unrestricted EVA, complete manual docking, the new Istok-2 lab and the story campaign are outside this release.
+On a test PC with an RTX 3060 at 1920 × 1080, median GPU frame time in Meridian fell from 62.55 to 44.19 ms. Performance varies with the scene, hardware and settings.
 
-[SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/SHA256SUMS.txt) · [Report a bug](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Contribute](../../CONTRIBUTING.md)
+[Release notes](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/ue5-0.3.0-alpha.2) · [SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/ue5-0.3.0-alpha.2/SHA256SUMS.txt) · [Report a bug](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Contribute](../../CONTRIBUTING.md)

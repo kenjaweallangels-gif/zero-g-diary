@@ -1,16 +1,18 @@
-**English**　/　[Русский](laptop-RU.md)　·　[Zero G Diary](../../README.md)　·　[UE5](ue5.md)
+**English** · [Русский](laptop-RU.md) · [Zero G Diary](../../README.md) · [UE5](ue5.md)
 
 # Laptop Edition · 1.8.0-rc.4
 
-**Linux x86-64  ·  AppImage  ·  WebGL 2**　/　[GitHub Release](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/laptop-1.8.0-rc.4)
+**Linux x86-64 · WebGL 2 · Mainly Russian interface**
 
-Explore the station in the original Three.js simulator. Pick this edition for an integrated GPU or to compare changes in a browser.
+A single-file application for laptops and PCs with integrated graphics. The download still uses the original project name, Aurora.
 
-![Station overview rendered from the public WebGL source](../media/web-overview.png)
+## Download and launch
 
-### AppImage · [Download · 497 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage)
+Open a terminal in your download folder. The first command checks the SHA-256 digest. Continue only if it passes.
 
-In the folder containing the download, check the hash. Continue only if it matches.
+### Run the AppImage
+
+[Download AppImage · 497 MiB](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage)
 
 ```bash
 printf '%s  %s\n' '81267a29f25109b5b52fa0fcfade4aad1fabc4cf39f18e51527255f450b47b44' 'orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage' | sha256sum -c -
@@ -21,23 +23,16 @@ chmod +x orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage
 ./orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage
 ```
 
-## Another way in · WebGL 2
+![Orbital view from the public WebGL client.](../media/web-overview.png)
 
-The same generation is available as source. With Node.js 22.12+ and npm, run the following in a fresh terminal. Open the local URL printed by Vite. Try `npm run desktop` for Electron if its desktop dependencies are installed.
+## Your first few minutes on board
 
-```bash
-git clone --depth 1 https://github.com/kenjaweallangels-gif/zero-g-diary.git
-cd zero-g-diary
-npm ci
-npm run dev
-```
+1. Look around with the mouse. Use **W A S D** to move.
+2. Float towards a handrail. When the prompt appears, press **G** to grab it, then **Space** to push off. Watch how long you keep moving without another push.
+3. Press **F7** to explore with the free camera. Press it again to return to the astronaut. **H** opens the controls.
 
-![External view from the public web version](../media/web-eva.png)
+![Station modules and truss in the public WebGL client](../media/web-eva.png)
 
-## What to try
+Both images come from the web client. [Run it from source](../../CONTRIBUTING.md#web) to change a scene and see the results in your browser.
 
-Find the station silhouette against the day side of Earth. Switch viewpoints and compare the edges of the solar panels. Report the viewpoint, time, GPU and browser if details vanish. The pictures here come from the public web source. The AppImage is a fixed release and can differ from current source.
-
-The AppImage is the reference for the original station layout, not a way to run Unreal features. The distribution still uses the historical name Aurora. No Windows or macOS installers are attached.
-
-[SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/SHA256SUMS.txt) · [Report a bug](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Contribute](../../CONTRIBUTING.md)
+[Release notes](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/laptop-1.8.0-rc.4) · [SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/SHA256SUMS.txt) · [Report a bug](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Contribute](../../CONTRIBUTING.md)

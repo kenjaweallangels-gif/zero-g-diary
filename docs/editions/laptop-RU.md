@@ -1,16 +1,18 @@
-[English](laptop.md)　/　**Русский**　·　[Zero G Diary](../../README-RU.md)　·　[UE5](ue5-RU.md)
+[English](laptop.md) · **Русский** · [Zero G Diary](../../README-RU.md) · [UE5](ue5-RU.md)
 
 # Laptop Edition · 1.8.0-rc.4
 
-**Linux x86-64  ·  AppImage  ·  WebGL 2**　/　[GitHub Release](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/laptop-1.8.0-rc.4)
+**Linux x86-64 · WebGL 2 · Интерфейс преимущественно на русском**
 
-Исследуйте станцию в исходном симуляторе на Three.js. Эта версия подойдёт для встроенной графики и для проверки изменений прямо в браузере.
+Готовая версия для ноутбуков и ПК со встроенной графикой. Запускается из одного файла. Название Aurora в имени файла сохранилось от первой версии проекта.
 
-![Вид станции в браузере из открытой версии на WebGL](../media/web-overview.png)
+## Установка и запуск
 
-### AppImage · [Скачать · 497 МиБ](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage)
+Откройте терминал в папке с загрузкой. Первая команда проверяет SHA-256. Продолжайте только при успешной проверке.
 
-В папке с загрузкой проверьте контрольную сумму. Продолжайте только при совпадении.
+### Запустить AppImage
+
+[Скачать AppImage · 497 МиБ](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage)
 
 ```bash
 printf '%s  %s\n' '81267a29f25109b5b52fa0fcfade4aad1fabc4cf39f18e51527255f450b47b44' 'orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage' | sha256sum -c -
@@ -21,23 +23,16 @@ chmod +x orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage
 ./orbital-station-aurora-1.8.0-rc.4-x86_64.AppImage
 ```
 
-## Запуск в браузере · WebGL 2
+![Открытая версия WebGL. Вид на станцию с орбиты.](../media/web-overview.png)
 
-Исходный код этого поколения открыт. Установите Node.js 22.12+ и npm, затем выполните команды в терминале. Откройте локальный адрес, который покажет Vite. При наличии зависимостей Electron можно также выполнить `npm run desktop`.
+## Первые минуты на станции
 
-```bash
-git clone --depth 1 https://github.com/kenjaweallangels-gif/zero-g-diary.git
-cd zero-g-diary
-npm ci
-npm run dev
-```
+1. Осмотритесь мышью. Клавиши **W A S D** задают направление движения.
+2. Подплывите к поручню. Когда появится подсказка, нажмите **G**, чтобы ухватиться, затем **Пробел**, чтобы оттолкнуться. Проследите, как долго продолжается движение без нового толчка.
+3. Нажмите **F7** для свободного обзора. Нажмите **F7** ещё раз, чтобы вернуться к персонажу. Клавиша **H** открывает подсказки.
 
-![Наружный вид в открытой веб-версии](../media/web-eva.png)
+![Модули и ферма станции в открытой версии WebGL](../media/web-eva.png)
 
-## Что попробовать
+Оба снимка сделаны в веб-версии проекта. [Запуск из исходников](../../CONTRIBUTING-RU.md#web) пригодится, если вы хотите менять сцену и сразу видеть результат в браузере.
 
-Найдите силуэт станции на фоне освещённой стороны Земли. Смените ракурс и сравните края солнечных батарей. Если детали пропали, укажите ракурс, время, видеокарту и браузер. Кадры на странице сняты в открытой веб-версии. Фиксированный выпуск AppImage может отличаться от текущих исходников.
-
-AppImage сохраняет исходную планировку станции. Функции версии Unreal в него не входят. В имени файла осталось прежнее название Aurora. Установщиков для Windows и macOS в выпуске нет.
-
-[SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/SHA256SUMS.txt) · [Сообщить об ошибке](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Как помочь](../../CONTRIBUTING-RU.md)
+[Страница выпуска](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/tag/laptop-1.8.0-rc.4) · [SHA256SUMS.txt](https://github.com/kenjaweallangels-gif/zero-g-diary/releases/download/laptop-1.8.0-rc.4/SHA256SUMS.txt) · [Сообщить об ошибке](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=bug_report.md) · [Как помочь](../../CONTRIBUTING-RU.md)

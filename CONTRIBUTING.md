@@ -35,6 +35,8 @@ Expect 10 passing suites and seven CSV samples plus a header. The last row is `6
 
 **Try a change.** In [drift.cpp](ue5/examples/drift.cpp), change only the middle pressure from 50.6625 to 25.33125 kPa and rename that CSV column. Rebuild. After 60 seconds the middle speed should move closer to 2 m/s. The other columns should stay fixed. For a useful PR, add a test of this ordering and keep the original example reproducible.
 
+![Drift speed at three different pressures](docs/media/drift-en.svg)
+
 ## Web
 
 **Node.js 22.12+ · npm · WebGL 2**
