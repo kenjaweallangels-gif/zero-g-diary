@@ -51,9 +51,16 @@ After extraction, you can optionally install for the current user with `./instal
 2. Approach the optical bench in Istok. When prompted, press **E** to start a recording. The photometer measures illuminance at the window in lux.
 3. Let the recording run for 900 seconds of simulation time. Compare the curve with the view of Earth. The shape depends on where the station was in its orbit when you started.
 
-| Optical bench | H1 cockpit |
-| --- | --- |
-| ![Photometer readings over 900 seconds](../media/istok-photometer.jpg) | ![H1 instruments](../media/h1-cockpit.jpg) |
+<table>
+  <tr>
+    <th width="50%">Optical bench</th>
+    <th width="50%">H1 cockpit</th>
+  </tr>
+  <tr>
+    <td><img src="../media/istok-photometer.jpg" alt="Photometer readings over 900 seconds"></td>
+    <td><img src="../media/h1-cockpit.jpg" alt="H1 instruments"></td>
+  </tr>
+</table>
 
 ## Changes in alpha 2
 

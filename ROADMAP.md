@@ -8,9 +8,16 @@
 
 The public UE5 alpha has an optical bench in **Istok**. **Istok-2** is a separate laboratory under development. The aim is to let people build an experiment, change one condition and see the effect on the equipment itself.
 
-| Prototype · circular laboratory | Prototype · water in contact with a wick |
-| --- | --- |
-| ![Experiment stations around the perimeter of Istok-2](docs/media/istok2-hall.png) | ![Water and wick test chamber](docs/media/istok2-wick.png) |
+<table>
+  <tr>
+    <th width="50%">Prototype · circular laboratory</th>
+    <th width="50%">Prototype · water in contact with a wick</th>
+  </tr>
+  <tr>
+    <td><img src="docs/media/istok2-hall.png" alt="Experiment stations around the perimeter of Istok-2"></td>
+    <td><img src="docs/media/istok2-wick.png" alt="Water and wick test chamber"></td>
+  </tr>
+</table>
 
 ### What we want to verify before release
 

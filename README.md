@@ -4,9 +4,16 @@
 
 A first-person orbital station simulator for **Linux x86-64**. Push off a handrail and drift through a module. Measure the sunlight at a laboratory window as the station orbits Earth.
 
-| [WebGL · Outside the station](docs/editions/laptop.md) | [UE5 · Meridian living quarters](docs/editions/ue5.md) |
-| --- | --- |
-| [![Station truss, modules and Earth in the WebGL client](docs/media/web-eva.png)](docs/editions/laptop.md) | [![A view down the illuminated Meridian module in UE5](docs/media/meridian.jpg)](docs/editions/ue5.md) |
+<table>
+  <tr>
+    <th width="50%"><a href="docs/editions/laptop.md">Laptop Edition · WebGL</a></th>
+    <th width="50%"><a href="docs/editions/ue5.md">Unreal Engine 5 · Meridian</a></th>
+  </tr>
+  <tr>
+    <td><a href="docs/editions/laptop.md"><img src="docs/media/web-eva.png" alt="Station truss, modules and Earth in the WebGL client"></a></td>
+    <td><a href="docs/editions/ue5.md"><img src="docs/media/meridian.jpg" alt="A view down the illuminated Meridian module in UE5"></a></td>
+  </tr>
+</table>
 
 ## Which version should I download?
 
@@ -14,7 +21,7 @@ A first-person orbital station simulator for **Linux x86-64**. Push off a handra
 
 Choose this for a first tour or a laptop with integrated graphics. One **497 MiB AppImage** runs the original WebGL 2 simulator. Move along handrails and push off to drift through a module. Switch to the free camera to inspect the truss and solar arrays from outside.
 
-**[Unreal Engine 5 0.3.0-alpha.2 · Download and install](docs/editions/ue5.md)**
+**[UE5 0.3.0-alpha.2 · Download and install](docs/editions/ue5.md)**
 
 Choose this for the station interiors and instruments. Change the lighting in Meridian, record a 15-minute light curve in the Istok lab and look around the H1 cockpit. Requires **Vulkan SM6**. Tested on Ubuntu 24.04. Choose the **DEB** for a menu shortcut or the **portable archive** to try it without installing.
 
@@ -24,9 +31,16 @@ Both applications run locally. The in-game interface is mainly in **Russian**. E
 
 **How much direct sunlight reaches the station window?** Go to the optical bench in Istok. Press **E** when prompted to start a recording. Compare the reading in lux with the view through the window. A run covers 900 seconds of simulation time.
 
-| Window in Istok | Photometer after a recording |
-| --- | --- |
-| ![Earth at night through the window](docs/media/istok-night.jpg) | ![Photometer screen with a completed 900-second light curve](docs/media/istok-photometer.jpg) |
+<table>
+  <tr>
+    <th width="50%">Window in Istok</th>
+    <th width="50%">Photometer after a recording</th>
+  </tr>
+  <tr>
+    <td><img src="docs/media/istok-night.jpg" alt="Earth at night through the window"></td>
+    <td><img src="docs/media/istok-photometer.jpg" alt="Photometer screen with a completed 900-second light curve"></td>
+  </tr>
+</table>
 
 ## Development plans
 
