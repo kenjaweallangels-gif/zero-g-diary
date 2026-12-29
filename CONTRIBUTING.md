@@ -31,11 +31,15 @@ ctest --test-dir build -C Release --output-on-failure
 
 For a multi-configuration Visual Studio build, the last command is `.\build\Release\drift-demo.exe`.
 
-Expect 10 passing suites and seven CSV samples plus a header. The last row is `60,2.000000,1.639338,1.388880`.
+Expect 15 passing suites and seven CSV samples plus a header. The last row is `60,2.000000,1.639338,1.388880`.
 
 **Try a change.** In [drift.cpp](ue5/examples/drift.cpp), change only the middle pressure from 50.6625 to 25.33125 kPa and rename that CSV column. Rebuild. After 60 seconds the middle speed should move closer to 2 m/s. The other columns should stay fixed. For a useful PR, add a test of this ordering and keep the original example reproducible.
 
 ![Drift speed at three different pressures](docs/media/drift-en.svg)
+
+### Equatorial lift
+
+The [CSV exercise](docs/experiments/lift.md) uses the same build. Start with [lift.cpp](ue5/examples/lift.cpp) for the numerical profile, [equator-walk.cpp](ue5/tests/equator-walk.cpp) for cabin controls or [equator-sky.cpp](ue5/tests/equator-sky.cpp) for the local horizon. Include initial conditions, units and a failing case when proposing a change to the physics.
 
 ## Web
 

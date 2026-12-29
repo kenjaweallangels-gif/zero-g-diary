@@ -42,6 +42,12 @@ Both applications run locally. The in-game interface is mainly in **Russian**. E
   </tr>
 </table>
 
+## Try a space elevator experiment
+
+Why does a climber need a sideways force even when it travels straight up? The [C++17 experiment](docs/experiments/lift.md) lets you compare an ascent and a descent with the same passenger load. Export the force, apparent weight and drive power at 131 points along each trip.
+
+The experiment runs from source. The two Linux downloads above have their own feature lists.
+
 ## Development plans
 
 The next simulation milestone is **Istok-2**, a laboratory for assembling experiments, comparing fluid behaviour in orbit and on Earth, and servicing equipment on an attached exterior platform. Cooperative experiments are a longer-term goal.

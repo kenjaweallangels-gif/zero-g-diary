@@ -28,6 +28,12 @@ The public UE5 alpha has an optical bench in **Istok**. **Istok-2** is a separat
 
 [Propose an experiment](https://github.com/kenjaweallangels-gif/zero-g-diary/issues/new?template=experiment.md) · [Test the public simulation core](CONTRIBUTING.md#cpp)
 
+## Equatorial lift
+
+The [public C++17 experiment](docs/experiments/lift.md) models a hypothetical tether between an equatorial terminal and a geostationary hub. Its tests cover the rotating reference frame, the thermal response to losing two pumps, cabin movement and the sky during an emergency stop.
+
+The UE5 prototype connects those calculations to the crew deck, passenger cabins and exterior observation cameras. Before a downloadable release, we plan to verify return trips, recovery after a stop and frame times on a dedicated test machine.
+
 ## Planned simulator milestones
 
 These are development targets. The [release notes](https://github.com/kenjaweallangels-gif/zero-g-diary/releases) describe each shipped build.
